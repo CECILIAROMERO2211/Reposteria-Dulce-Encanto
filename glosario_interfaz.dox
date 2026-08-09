@@ -1,0 +1,154 @@
+/**
+ * @file glosario_interfaz.dox
+ * @brief Glosario técnico de HTML, CSS y JavaScript de Dulce Encanto.
+ *
+ * @page glosario_interfaz Glosario de la interfaz
+ *
+ * @section glosario_html Glosario de index.html
+ *
+ * - **HTML5:** lenguaje utilizado para estructurar la página.
+ * - **head:** contiene metadatos y enlaces a recursos.
+ * - **body:** contiene los elementos visibles.
+ * - **header:** encabezado principal.
+ * - **nav:** conjunto de enlaces de navegación.
+ * - **main:** contenido principal.
+ * - **section:** bloque temático.
+ * - **article:** contenido independiente.
+ * - **footer:** pie de página.
+ * - **div:** contenedor genérico.
+ * - **span:** contenedor de texto en línea.
+ * - **class:** nombre reutilizable para aplicar CSS.
+ * - **id:** identificador único usado por enlaces, CSS o JavaScript.
+ * - **onclick:** ejecuta código cuando se hace clic.
+ * - **oninput:** ejecuta código cuando cambia un campo.
+ * - **onchange:** ejecuta código al cambiar una selección.
+ * - **input:** campo de entrada.
+ * - **select:** lista desplegable.
+ * - **textarea:** campo de texto multilínea.
+ * - **script:** conecta JavaScript.
+ * - **link:** conecta recursos como CSS o fuentes.
+ *
+ * @section glosario_css Glosario de estilos.css
+ *
+ * - **selector:** define qué elementos se estilizan.
+ * - **propiedad:** característica visual que se modifica.
+ * - **valor:** configuración asignada a la propiedad.
+ * - **:root:** raíz del documento y lugar habitual para variables CSS.
+ * - **var():** recupera el valor de una variable CSS.
+ * - **display:flex:** activa Flexbox.
+ * - **display:grid:** activa CSS Grid.
+ * - **gap:** separación entre elementos.
+ * - **padding:** espacio interior.
+ * - **margin:** espacio exterior.
+ * - **border:** borde.
+ * - **border-radius:** redondea esquinas.
+ * - **box-shadow:** agrega sombra.
+ * - **transition:** anima cambios de propiedades.
+ * - **transform:** mueve, rota o escala.
+ * - **position:relative:** crea referencia de posicionamiento.
+ * - **position:absolute:** posiciona respecto a un ancestro.
+ * - **position:fixed:** fija respecto a la ventana.
+ * - **position:sticky:** permanece visible al hacer scroll.
+ * - **z-index:** prioridad visual de superposición.
+ * - **object-fit:cover:** llena un marco sin deformar la imagen.
+ * - **@media:** aplica reglas para determinados tamaños de pantalla.
+ * - **hover:** estado del elemento bajo el puntero.
+ *
+ * @section glosario_js Glosario general de script.js
+ *
+ * - **JavaScript:** lenguaje que agrega comportamiento a la interfaz.
+ * - **let:** declara una variable reasignable.
+ * - **const:** declara una variable que no se reasigna.
+ * - **function:** declara una función.
+ * - **array:** colección ordenada.
+ * - **objeto:** conjunto de propiedades.
+ * - **DOM:** representación de HTML accesible desde JavaScript.
+ * - **document:** objeto principal del DOM.
+ * - **getElementById():** obtiene un elemento por id.
+ * - **querySelectorAll():** obtiene elementos por selector CSS.
+ * - **innerHTML:** modifica estructura HTML interna.
+ * - **textContent:** modifica texto sin interpretar HTML.
+ * - **classList:** administra clases CSS.
+ * - **forEach():** recorre un arreglo.
+ * - **filter():** crea un arreglo filtrado.
+ * - **find():** localiza el primer elemento coincidente.
+ * - **sort():** ordena elementos.
+ * - **reduce():** acumula valores.
+ * - **push():** agrega al final.
+ * - **unshift():** agrega al inicio.
+ * - **spread (...):** copia propiedades o elementos.
+ * - **template literal:** cadena con acentos invertidos y ${}.
+ * - **alert():** muestra una ventana de mensaje.
+ *
+ * @section funciones_js Glosario por función de JavaScript
+ *
+ * @subsection g_imagen imagen()
+ * Genera la URL de una fotografía según la categoría.
+ * Conceptos: objeto, clave, template literal, return.
+ *
+ * @subsection g_mostrarProductos mostrarProductos()
+ * Genera las tarjetas del catálogo.
+ * Conceptos: DOM, createElement(), innerHTML, forEach(), appendChild().
+ *
+ * @subsection g_filtrarProductos filtrarProductos()
+ * Cambia la categoría activa.
+ * Conceptos: querySelectorAll(), classList, this.
+ *
+ * @subsection g_buscarProductos buscarProductos()
+ * Ejecuta la lógica de filtrado mientras se escribe.
+ *
+ * @subsection g_aplicarFiltros aplicarFiltros()
+ * Combina categoría y texto.
+ * Conceptos: filter(), includes(), trim(), toLowerCase(), &&, ||.
+ *
+ * @subsection g_ordenarProductos ordenarProductos()
+ * Ordena productos.
+ * Conceptos: sort(), localeCompare(), spread.
+ *
+ * @subsection g_agregarCarrito agregarAlCarrito()
+ * Inserta o incrementa un artículo.
+ * Conceptos: find(), push(), spread, ++.
+ *
+ * @subsection g_actualizarCarrito actualizarCarrito()
+ * Redibuja el carrito y calcula cantidades y total.
+ * Conceptos: reduce(), innerHTML, toLocaleString().
+ *
+ * @subsection g_eliminarCarrito eliminarDelCarrito()
+ * Elimina un producto por id.
+ * Conceptos: filter(), !==.
+ *
+ * @subsection g_abrirCarrito abrirCarrito()
+ * Agrega la clase active al carrito y overlay.
+ *
+ * @subsection g_cerrarCarrito cerrarCarrito()
+ * Elimina la clase active.
+ *
+ * @subsection g_finalizar finalizarPedido()
+ * Valida el carrito, confirma y lo vacía.
+ * Conceptos: length, alert(), return.
+ *
+ * @subsection g_irProductos irProductos()
+ * Desplaza suavemente hasta el catálogo.
+ * Conceptos: scrollIntoView(), smooth.
+ *
+ * @subsection g_mostrarFormulario mostrarFormulario()
+ * Abre el modal de alta de producto.
+ *
+ * @subsection g_cerrarFormulario cerrarFormulario()
+ * Cierra el modal de alta.
+ *
+ * @subsection g_agregarNuevo agregarProductoNuevo()
+ * Valida y registra un producto.
+ * Conceptos: Number(), Date.now(), Math.random(), Math.floor(), unshift().
+ *
+ * @subsection g_mostrarVentas mostrarVentas()
+ * Calcula y muestra indicadores del pedido.
+ * Conceptos: reduce(), length, textContent.
+ *
+ * @subsection g_cerrarVentas cerrarVentas()
+ * Oculta el modal de ventas.
+ *
+ * @subsection g_dom DOMContentLoaded
+ * Inicializa catálogo y carrito cuando el HTML ya está cargado.
+ * Conceptos: addEventListener(), evento, función flecha.
+ */

@@ -1,0 +1,66 @@
+/**
+ * @file glosario.dox
+ * @brief Glosario complementario de Repostería Dulce Encanto.
+ *
+ * @page glosario_detallado Glosario detallado por función
+ *
+ * @section g_leer_entero leerEntero()
+ * - **mensaje:** texto mostrado al usuario.
+ * - **minimo / maximo:** límites permitidos.
+ * - **cin:** recibe datos desde teclado.
+ * - **cin.clear():** recupera cin después de una entrada incorrecta.
+ * - **cin.ignore():** elimina caracteres inválidos del buffer.
+ * - **numeric_limits:** permite determinar cuánto texto puede descartarse.
+ *
+ * @section g_leer_texto leerTexto()
+ * - **getline():** captura una línea completa.
+ * - **empty():** verifica si la cadena está vacía.
+ * - **do...while:** obliga a solicitar el dato al menos una vez.
+ *
+ * @section g_catalogo mostrarCatalogo()
+ * - **vector:** guarda la colección de productos.
+ * - **const &:** evita copias y modificaciones.
+ * - **setw():** organiza columnas.
+ * - **fixed / setprecision():** formatea los precios.
+ *
+ * @section g_buscar buscarProducto()
+ * - **puntero:** contiene una dirección de memoria.
+ * - **&producto:** obtiene la dirección del producto.
+ * - **nullptr:** indica que no se encontró ningún producto.
+ *
+ * @section g_mostrar_pedido mostrarPedido()
+ * - **DetallePedido:** producto más cantidad.
+ * - **subtotal:** precio multiplicado por cantidad.
+ * - **pedido.total:** importe acumulado del pedido.
+ *
+ * @section g_registrar registrarPedido()
+ * - **queue:** almacena pedidos en orden FIFO.
+ * - **push_back():** agrega detalles al vector del pedido.
+ * - **push():** agrega el pedido a la cola.
+ * - **static_cast<int>():** convierte size_t a int.
+ * - **->:** accede a un miembro por medio de un puntero.
+ *
+ * @section g_consultar consultarPedidos()
+ * - **paso por valor:** crea una copia de la cola.
+ * - **front():** consulta el primer pedido.
+ * - **pop():** elimina el primero únicamente de la copia.
+ * - **empty():** comprueba si quedan elementos.
+ *
+ * @section g_atender atenderPedido()
+ * - **referencia &:** modifica directamente la cola original.
+ * - **front():** obtiene el pedido más antiguo.
+ * - **pop():** lo elimina de la cola original.
+ * - **+=:** acumula ingresos.
+ *
+ * @section g_resumen mostrarResumen()
+ * - **size():** cantidad de pedidos pendientes.
+ * - **pedidosAtendidos:** contador acumulado.
+ * - **ingresosTotales:** suma de pedidos entregados.
+ *
+ * @section g_main main()
+ * - **vector<Producto>:** catálogo inicial.
+ * - **queue<Pedido>:** fila de pedidos.
+ * - **do...while:** mantiene activo el menú.
+ * - **switch / case:** ejecuta la opción elegida.
+ * - **return 0:** finalización correcta.
+ */

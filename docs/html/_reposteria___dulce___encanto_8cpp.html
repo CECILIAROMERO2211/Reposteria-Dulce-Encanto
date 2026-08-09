@@ -1,0 +1,1046 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Reposteria Dulce Encanto: Referencia del archivo Reposteria_Dulce_Encanto.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Reposteria Dulce Encanto<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_reposteria___dulce___encanto_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo Reposteria_Dulce_Encanto.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Sistema de pedidos para la repostería "Dulce Encanto".  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &lt;iomanip&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;limits&gt;</code><br />
+<code>#include &lt;queue&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+</div>
+<p><a href="_reposteria___dulce___encanto_8cpp_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Clases</h2></td></tr>
+<tr class="memitem:Producto" id="r_Producto"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_producto.html">Producto</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Representa un producto disponible en la repostería.  <a href="struct_producto.html#details">Más...</a><br /></td></tr>
+<tr class="memitem:DetallePedido" id="r_DetallePedido"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_detalle_pedido.html">DetallePedido</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Representa un producto específico agregado a un pedido.  <a href="struct_detalle_pedido.html#details">Más...</a><br /></td></tr>
+<tr class="memitem:Pedido" id="r_Pedido"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_pedido.html">Pedido</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Representa un pedido completo de un cliente.  <a href="struct_pedido.html#details">Más...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a16144f7fb047bdf8f13b675e2d3ee87f" id="r_a16144f7fb047bdf8f13b675e2d3ee87f"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a16144f7fb047bdf8f13b675e2d3ee87f">leerEntero</a> (const string &amp;mensaje, int minimo, int maximo)</td></tr>
+<tr class="memdesc:a16144f7fb047bdf8f13b675e2d3ee87f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lee y valida un número entero dentro de un intervalo.  <br /></td></tr>
+<tr class="memitem:a9a2f3b33b06f6d7c5472b9a941811767" id="r_a9a2f3b33b06f6d7c5472b9a941811767"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a9a2f3b33b06f6d7c5472b9a941811767">leerTexto</a> (const string &amp;mensaje)</td></tr>
+<tr class="memdesc:a9a2f3b33b06f6d7c5472b9a941811767"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lee una cadena de texto y evita campos vacíos.  <br /></td></tr>
+<tr class="memitem:a8260450ceb16b17d64d505e32af6f912" id="r_a8260450ceb16b17d64d505e32af6f912"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8260450ceb16b17d64d505e32af6f912">mostrarCatalogo</a> (const vector&lt; <a class="el" href="struct_producto.html">Producto</a> &gt; &amp;catalogo)</td></tr>
+<tr class="memdesc:a8260450ceb16b17d64d505e32af6f912"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra en consola todos los productos del catálogo.  <br /></td></tr>
+<tr class="memitem:a5c7d6a25ebaf10648a4749dcbe21f17d" id="r_a5c7d6a25ebaf10648a4749dcbe21f17d"><td class="memItemLeft">const <a class="el" href="struct_producto.html">Producto</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a5c7d6a25ebaf10648a4749dcbe21f17d">buscarProducto</a> (const vector&lt; <a class="el" href="struct_producto.html">Producto</a> &gt; &amp;catalogo, int id)</td></tr>
+<tr class="memdesc:a5c7d6a25ebaf10648a4749dcbe21f17d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Busca un producto por su identificador.  <br /></td></tr>
+<tr class="memitem:a7a06b5dd3d2e8e43c4c86e20f1c68824" id="r_a7a06b5dd3d2e8e43c4c86e20f1c68824"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7a06b5dd3d2e8e43c4c86e20f1c68824">mostrarPedido</a> (const <a class="el" href="struct_pedido.html">Pedido</a> &amp;pedido)</td></tr>
+<tr class="memdesc:a7a06b5dd3d2e8e43c4c86e20f1c68824"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra la información completa de un pedido.  <br /></td></tr>
+<tr class="memitem:a2d3f9647329b82ca4df1649fc5ab436a" id="r_a2d3f9647329b82ca4df1649fc5ab436a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2d3f9647329b82ca4df1649fc5ab436a">registrarPedido</a> (const vector&lt; <a class="el" href="struct_producto.html">Producto</a> &gt; &amp;catalogo, queue&lt; <a class="el" href="struct_pedido.html">Pedido</a> &gt; &amp;pedidosPendientes, int &amp;siguienteFolio)</td></tr>
+<tr class="memdesc:a2d3f9647329b82ca4df1649fc5ab436a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra un nuevo pedido y lo agrega a la cola de pendientes.  <br /></td></tr>
+<tr class="memitem:ae0900b4d418d66e1d82119b91f6b16e2" id="r_ae0900b4d418d66e1d82119b91f6b16e2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae0900b4d418d66e1d82119b91f6b16e2">consultarPedidos</a> (queue&lt; <a class="el" href="struct_pedido.html">Pedido</a> &gt; pedidosPendientes)</td></tr>
+<tr class="memdesc:ae0900b4d418d66e1d82119b91f6b16e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Consulta todos los pedidos pendientes sin modificar la cola original.  <br /></td></tr>
+<tr class="memitem:aa71cba1061554cfacdaf6bad475e71f9" id="r_aa71cba1061554cfacdaf6bad475e71f9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa71cba1061554cfacdaf6bad475e71f9">atenderPedido</a> (queue&lt; <a class="el" href="struct_pedido.html">Pedido</a> &gt; &amp;pedidosPendientes, int &amp;pedidosAtendidos, double &amp;ingresosTotales)</td></tr>
+<tr class="memdesc:aa71cba1061554cfacdaf6bad475e71f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Atiende el siguiente pedido respetando el orden FIFO.  <br /></td></tr>
+<tr class="memitem:a7ec5abd051c6ab813f825004a522faa9" id="r_a7ec5abd051c6ab813f825004a522faa9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7ec5abd051c6ab813f825004a522faa9">mostrarResumen</a> (const queue&lt; <a class="el" href="struct_pedido.html">Pedido</a> &gt; &amp;pedidosPendientes, int pedidosAtendidos, double ingresosTotales)</td></tr>
+<tr class="memdesc:a7ec5abd051c6ab813f825004a522faa9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra un resumen general del día.  <br /></td></tr>
+<tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
+<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función principal y punto de inicio del programa.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Sistema de pedidos para la repostería "Dulce Encanto". </p>
+<p>Este programa administra un catálogo de productos, registra pedidos, mantiene los pedidos pendientes en una cola FIFO, permite atenderlos y muestra un resumen de ingresos.</p>
+<p>El código está documentado con Doxygen y además contiene comentarios explicativos prácticamente línea por línea para facilitar su estudio.</p>
+<p>Estructuras principales utilizadas:</p><ul>
+<li>std::vector: almacena el catálogo y los productos de cada pedido.</li>
+<li>std::queue: mantiene los pedidos pendientes en orden FIFO.</li>
+</ul>
+<dl class="section author"><dt>Autor</dt><dd>Cecilia Romero Granados </dd></dl>
+<dl class="section date"><dt>Fecha</dt><dd>2026 </dd></dl>
+<dl class="section version"><dt>Versión</dt><dd>1.0 </dd></dl>
+
+<p class="definition">Definición en el archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="aa71cba1061554cfacdaf6bad475e71f9" name="aa71cba1061554cfacdaf6bad475e71f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa71cba1061554cfacdaf6bad475e71f9">&#9670;&#160;</a></span>atenderPedido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderPedido </td>
+          <td>(</td>
+          <td class="paramtype">queue&lt; <a class="el" href="struct_pedido.html">Pedido</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pedidosPendientes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>pedidosAtendidos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double &amp;</td>          <td class="paramname"><span class="paramname"><em>ingresosTotales</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Atiende el siguiente pedido respetando el orden FIFO. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pedidosPendientes</td><td>Referencia a la cola original. </td></tr>
+    <tr><td class="paramname">pedidosAtendidos</td><td>Contador de pedidos ya atendidos. </td></tr>
+    <tr><td class="paramname">ingresosTotales</td><td>Acumulador de ingresos obtenidos.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>Glosario de atenderPedido()</dt><dd><ul>
+<li>referencia &amp;: permite modificar la variable original.</li>
+<li>front(): obtiene el pedido más antiguo.</li>
+<li>pop(): elimina el pedido frontal de la cola.</li>
+<li>+=: suma un valor a una variable existente.</li>
+<li>const: evita modificar accidentalmente el pedido copiado. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00488">488</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  489</span>                                            {</div>
+<div class="line"><span class="lineno">  490</span> </div>
+<div class="line"><span class="lineno">  491</span>    <span class="comment">/* Comprueba si existen pedidos para atender. */</span></div>
+<div class="line"><span class="lineno">  492</span>    <span class="keywordflow">if</span> (pedidosPendientes.empty()) {</div>
+<div class="line"><span class="lineno">  493</span> </div>
+<div class="line"><span class="lineno">  494</span>        <span class="comment">/* Informa al usuario que la cola está vacía. */</span></div>
+<div class="line"><span class="lineno">  495</span>        cout &lt;&lt; <span class="stringliteral">&quot;\nNo hay pedidos para atender.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  496</span> </div>
+<div class="line"><span class="lineno">  497</span>        <span class="comment">/* Termina la función. */</span></div>
+<div class="line"><span class="lineno">  498</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  499</span>    }</div>
+<div class="line"><span class="lineno">  500</span> </div>
+<div class="line"><span class="lineno">  501</span>    <span class="comment">/* Copia el pedido que se encuentra al frente de la cola. */</span></div>
+<div class="line"><span class="lineno">  502</span>    <span class="keyword">const</span> <a class="code hl_struct" href="struct_pedido.html">Pedido</a> atendido = pedidosPendientes.front();</div>
+<div class="line"><span class="lineno">  503</span> </div>
+<div class="line"><span class="lineno">  504</span>    <span class="comment">/* Elimina ese pedido de la cola original. */</span></div>
+<div class="line"><span class="lineno">  505</span>    pedidosPendientes.pop();</div>
+<div class="line"><span class="lineno">  506</span> </div>
+<div class="line"><span class="lineno">  507</span>    <span class="comment">/* Incrementa el contador de pedidos atendidos. */</span></div>
+<div class="line"><span class="lineno">  508</span>    ++pedidosAtendidos;</div>
+<div class="line"><span class="lineno">  509</span> </div>
+<div class="line"><span class="lineno">  510</span>    <span class="comment">/* Suma el total del pedido a los ingresos del día. */</span></div>
+<div class="line"><span class="lineno">  511</span>    ingresosTotales += atendido.<a class="code hl_variable" href="struct_pedido.html#abeacd6a1a88d21b9151bce25a7409f21">total</a>;</div>
+<div class="line"><span class="lineno">  512</span> </div>
+<div class="line"><span class="lineno">  513</span>    <span class="comment">/* Muestra un mensaje de confirmación. */</span></div>
+<div class="line"><span class="lineno">  514</span>    cout &lt;&lt; <span class="stringliteral">&quot;\nPedido atendido y entregado:\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  515</span> </div>
+<div class="line"><span class="lineno">  516</span>    <span class="comment">/* Imprime la información del pedido atendido. */</span></div>
+<div class="line"><span class="lineno">  517</span>    <a class="code hl_function" href="#a7a06b5dd3d2e8e43c4c86e20f1c68824">mostrarPedido</a>(atendido);</div>
+<div class="line"><span class="lineno">  518</span>}</div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_a7a06b5dd3d2e8e43c4c86e20f1c68824"><div class="ttname"><a href="#a7a06b5dd3d2e8e43c4c86e20f1c68824">mostrarPedido</a></div><div class="ttdeci">void mostrarPedido(const Pedido &amp;pedido)</div><div class="ttdoc">Muestra la información completa de un pedido.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00316">Reposteria_Dulce_Encanto.cpp:316</a></div></div>
+<div class="ttc" id="astruct_pedido_html"><div class="ttname"><a href="struct_pedido.html">Pedido</a></div><div class="ttdoc">Representa un pedido completo de un cliente.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00108">Reposteria_Dulce_Encanto.cpp:108</a></div></div>
+<div class="ttc" id="astruct_pedido_html_abeacd6a1a88d21b9151bce25a7409f21"><div class="ttname"><a href="struct_pedido.html#abeacd6a1a88d21b9151bce25a7409f21">Pedido::total</a></div><div class="ttdeci">double total</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00120">Reposteria_Dulce_Encanto.cpp:120</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a5c7d6a25ebaf10648a4749dcbe21f17d" name="a5c7d6a25ebaf10648a4749dcbe21f17d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c7d6a25ebaf10648a4749dcbe21f17d">&#9670;&#160;</a></span>buscarProducto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_producto.html">Producto</a> * buscarProducto </td>
+          <td>(</td>
+          <td class="paramtype">const vector&lt; <a class="el" href="struct_producto.html">Producto</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>catalogo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>id</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Busca un producto por su identificador. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">catalogo</td><td>Vector donde se realizará la búsqueda. </td></tr>
+    <tr><td class="paramname">id</td><td>Identificador que se desea localizar. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Puntero al producto encontrado o nullptr si no existe.</dd></dl>
+<dl class="section user"><dt>Glosario de buscarProducto()</dt><dd><ul>
+<li>const Producto*: puntero a un <a class="el" href="struct_producto.html" title="Representa un producto disponible en la repostería.">Producto</a> que no debe modificarse.</li>
+<li>&amp;: operador que obtiene la dirección de memoria de una variable.</li>
+<li>puntero: variable que almacena una dirección de memoria.</li>
+<li>nullptr: valor especial que indica que un puntero no apunta a un objeto.</li>
+<li>==: operador de comparación de igualdad. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00287">287</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  287</span>                                                                         {</div>
+<div class="line"><span class="lineno">  288</span> </div>
+<div class="line"><span class="lineno">  289</span>    <span class="comment">/* Recorre uno por uno los productos del catálogo. */</span></div>
+<div class="line"><span class="lineno">  290</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <a class="code hl_struct" href="struct_producto.html">Producto</a>&amp; producto : catalogo) {</div>
+<div class="line"><span class="lineno">  291</span> </div>
+<div class="line"><span class="lineno">  292</span>        <span class="comment">/* Comprueba si el identificador coincide con el solicitado. */</span></div>
+<div class="line"><span class="lineno">  293</span>        <span class="keywordflow">if</span> (producto.id == <span class="keywordtype">id</span>) {</div>
+<div class="line"><span class="lineno">  294</span> </div>
+<div class="line"><span class="lineno">  295</span>            <span class="comment">/* Devuelve la dirección de memoria del producto encontrado. */</span></div>
+<div class="line"><span class="lineno">  296</span>            <span class="keywordflow">return</span> &amp;producto;</div>
+<div class="line"><span class="lineno">  297</span>        }</div>
+<div class="line"><span class="lineno">  298</span>    }</div>
+<div class="line"><span class="lineno">  299</span> </div>
+<div class="line"><span class="lineno">  300</span>    <span class="comment">/* Si ningún producto coincide, devuelve un puntero nulo. */</span></div>
+<div class="line"><span class="lineno">  301</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  302</span>}</div>
+<div class="ttc" id="astruct_producto_html"><div class="ttname"><a href="struct_producto.html">Producto</a></div><div class="ttdoc">Representa un producto disponible en la repostería.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00060">Reposteria_Dulce_Encanto.cpp:60</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ae0900b4d418d66e1d82119b91f6b16e2" name="ae0900b4d418d66e1d82119b91f6b16e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0900b4d418d66e1d82119b91f6b16e2">&#9670;&#160;</a></span>consultarPedidos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void consultarPedidos </td>
+          <td>(</td>
+          <td class="paramtype">queue&lt; <a class="el" href="struct_pedido.html">Pedido</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>pedidosPendientes</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Consulta todos los pedidos pendientes sin modificar la cola original. </p>
+<p>La cola se recibe por valor, por lo que la función trabaja con una copia. Esto permite utilizar pop() para recorrerla sin eliminar los pedidos reales.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pedidosPendientes</td><td>Copia de la cola de pedidos.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>Glosario de consultarPedidos()</dt><dd><ul>
+<li>paso por valor: crea una copia independiente del argumento.</li>
+<li>empty(): indica si la cola está vacía.</li>
+<li>size(): devuelve la cantidad de elementos.</li>
+<li>front(): obtiene el primer elemento de la cola.</li>
+<li>pop(): elimina el primer elemento de la cola.</li>
+<li>FIFO: First In, First Out; primero en entrar, primero en salir. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00441">441</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  441</span>                                                       {</div>
+<div class="line"><span class="lineno">  442</span> </div>
+<div class="line"><span class="lineno">  443</span>    <span class="comment">/* Comprueba si la copia de la cola está vacía. */</span></div>
+<div class="line"><span class="lineno">  444</span>    <span class="keywordflow">if</span> (pedidosPendientes.empty()) {</div>
+<div class="line"><span class="lineno">  445</span> </div>
+<div class="line"><span class="lineno">  446</span>        <span class="comment">/* Informa que no existen pedidos pendientes. */</span></div>
+<div class="line"><span class="lineno">  447</span>        cout &lt;&lt; <span class="stringliteral">&quot;\nNo hay pedidos pendientes.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  448</span> </div>
+<div class="line"><span class="lineno">  449</span>        <span class="comment">/* Termina la función inmediatamente. */</span></div>
+<div class="line"><span class="lineno">  450</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  451</span>    }</div>
+<div class="line"><span class="lineno">  452</span> </div>
+<div class="line"><span class="lineno">  453</span>    <span class="comment">/* Imprime el encabezado de la sección. */</span></div>
+<div class="line"><span class="lineno">  454</span>    cout &lt;&lt; <span class="stringliteral">&quot;\n========== PEDIDOS PENDIENTES ==========\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  455</span> </div>
+<div class="line"><span class="lineno">  456</span>    <span class="comment">/* Muestra cuántos pedidos están esperando. */</span></div>
+<div class="line"><span class="lineno">  457</span>    cout &lt;&lt; <span class="stringliteral">&quot;Total en espera: &quot;</span> &lt;&lt; pedidosPendientes.size() &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><span class="lineno">  458</span> </div>
+<div class="line"><span class="lineno">  459</span>    <span class="comment">/* Recorre la copia de la cola hasta dejarla vacía. */</span></div>
+<div class="line"><span class="lineno">  460</span>    <span class="keywordflow">while</span> (!pedidosPendientes.empty()) {</div>
+<div class="line"><span class="lineno">  461</span> </div>
+<div class="line"><span class="lineno">  462</span>        <span class="comment">/* Muestra el pedido ubicado al frente de la cola. */</span></div>
+<div class="line"><span class="lineno">  463</span>        <a class="code hl_function" href="#a7a06b5dd3d2e8e43c4c86e20f1c68824">mostrarPedido</a>(pedidosPendientes.front());</div>
+<div class="line"><span class="lineno">  464</span> </div>
+<div class="line"><span class="lineno">  465</span>        <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  466</span><span class="comment">         * Elimina el elemento frontal de la COPIA.</span></div>
+<div class="line"><span class="lineno">  467</span><span class="comment">         * La cola original no se modifica.</span></div>
+<div class="line"><span class="lineno">  468</span><span class="comment">         */</span></div>
+<div class="line"><span class="lineno">  469</span>        pedidosPendientes.pop();</div>
+<div class="line"><span class="lineno">  470</span>    }</div>
+<div class="line"><span class="lineno">  471</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a16144f7fb047bdf8f13b675e2d3ee87f" name="a16144f7fb047bdf8f13b675e2d3ee87f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16144f7fb047bdf8f13b675e2d3ee87f">&#9670;&#160;</a></span>leerEntero()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int leerEntero </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>mensaje</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>minimo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maximo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lee y valida un número entero dentro de un intervalo. </p>
+<p>La función solicita un valor al usuario y no termina hasta recibir un número entero que se encuentre entre minimo y maximo. También limpia el estado de cin cuando la entrada es inválida.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mensaje</td><td>Texto que se muestra antes de solicitar el dato. </td></tr>
+    <tr><td class="paramname">minimo</td><td>Valor mínimo permitido. </td></tr>
+    <tr><td class="paramname">maximo</td><td>Valor máximo permitido. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Entero válido introducido por el usuario.</dd></dl>
+<dl class="section user"><dt>Glosario de leerEntero()</dt><dd><ul>
+<li>const: indica que un dato no será modificado.</li>
+<li>string&amp;: referencia a una cadena, evita copiarla innecesariamente.</li>
+<li>while(true): ciclo que continúa hasta ejecutar return.</li>
+<li>cin: flujo de entrada estándar.</li>
+<li>&amp;&amp;: operador lógico AND; ambas condiciones deben ser verdaderas.</li>
+<li>numeric_limits: obtiene límites de tipos numéricos.</li>
+<li>streamsize: tipo usado por los flujos de C++.</li>
+<li>cin.ignore(): descarta caracteres pendientes de la entrada.</li>
+<li>cin.clear(): limpia el estado de error de cin.</li>
+<li>return: finaliza la función y devuelve un valor. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00149">149</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  149</span>                                                              {</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    <span class="comment">/* Variable donde se almacenará temporalmente el valor capturado. */</span></div>
+<div class="line"><span class="lineno">  152</span>    <span class="keywordtype">int</span> valor;</div>
+<div class="line"><span class="lineno">  153</span> </div>
+<div class="line"><span class="lineno">  154</span>    <span class="comment">/* Repite el proceso hasta que el usuario introduzca un dato válido. */</span></div>
+<div class="line"><span class="lineno">  155</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>) {</div>
+<div class="line"><span class="lineno">  156</span> </div>
+<div class="line"><span class="lineno">  157</span>        <span class="comment">/* Muestra el mensaje recibido como parámetro. */</span></div>
+<div class="line"><span class="lineno">  158</span>        cout &lt;&lt; mensaje;</div>
+<div class="line"><span class="lineno">  159</span> </div>
+<div class="line"><span class="lineno">  160</span>        <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  161</span><span class="comment">         * Intenta leer un entero y al mismo tiempo comprueba</span></div>
+<div class="line"><span class="lineno">  162</span><span class="comment">         * que esté dentro del intervalo permitido.</span></div>
+<div class="line"><span class="lineno">  163</span><span class="comment">         */</span></div>
+<div class="line"><span class="lineno">  164</span>        <span class="keywordflow">if</span> (cin &gt;&gt; valor &amp;&amp; valor &gt;= minimo &amp;&amp; valor &lt;= maximo) {</div>
+<div class="line"><span class="lineno">  165</span> </div>
+<div class="line"><span class="lineno">  166</span>            <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  167</span><span class="comment">             * Elimina el salto de línea y cualquier dato restante</span></div>
+<div class="line"><span class="lineno">  168</span><span class="comment">             * que haya quedado en el buffer de entrada.</span></div>
+<div class="line"><span class="lineno">  169</span><span class="comment">             */</span></div>
+<div class="line"><span class="lineno">  170</span>            cin.ignore(numeric_limits&lt;streamsize&gt;::max(), <span class="charliteral">&#39;\n&#39;</span>);</div>
+<div class="line"><span class="lineno">  171</span> </div>
+<div class="line"><span class="lineno">  172</span>            <span class="comment">/* Devuelve el número válido y termina la función. */</span></div>
+<div class="line"><span class="lineno">  173</span>            <span class="keywordflow">return</span> valor;</div>
+<div class="line"><span class="lineno">  174</span>        }</div>
+<div class="line"><span class="lineno">  175</span> </div>
+<div class="line"><span class="lineno">  176</span>        <span class="comment">/* Informa al usuario que la entrada no es válida. */</span></div>
+<div class="line"><span class="lineno">  177</span>        cout &lt;&lt; <span class="stringliteral">&quot;Entrada no valida. Escribe un numero entre &quot;</span> &lt;&lt; minimo</div>
+<div class="line"><span class="lineno">  178</span>             &lt;&lt; <span class="stringliteral">&quot; y &quot;</span> &lt;&lt; maximo &lt;&lt; <span class="stringliteral">&quot;.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  179</span> </div>
+<div class="line"><span class="lineno">  180</span>        <span class="comment">/* Limpia la bandera de error que pudo generar cin. */</span></div>
+<div class="line"><span class="lineno">  181</span>        cin.clear();</div>
+<div class="line"><span class="lineno">  182</span> </div>
+<div class="line"><span class="lineno">  183</span>        <span class="comment">/* Descarta la entrada incorrecta hasta encontrar un salto de línea. */</span></div>
+<div class="line"><span class="lineno">  184</span>        cin.ignore(numeric_limits&lt;streamsize&gt;::max(), <span class="charliteral">&#39;\n&#39;</span>);</div>
+<div class="line"><span class="lineno">  185</span>    }</div>
+<div class="line"><span class="lineno">  186</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a9a2f3b33b06f6d7c5472b9a941811767" name="a9a2f3b33b06f6d7c5472b9a941811767"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a2f3b33b06f6d7c5472b9a941811767">&#9670;&#160;</a></span>leerTexto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">string leerTexto </td>
+          <td>(</td>
+          <td class="paramtype">const string &amp;</td>          <td class="paramname"><span class="paramname"><em>mensaje</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lee una cadena de texto y evita campos vacíos. </p>
+<p>Solicita texto mediante getline(). Si el usuario no escribe nada, vuelve a solicitarlo hasta recibir una cadena válida.</p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mensaje</td><td>Texto que se muestra antes de capturar el dato. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Devuelve</dt><dd>Cadena no vacía escrita por el usuario.</dd></dl>
+<dl class="section user"><dt>Glosario de leerTexto()</dt><dd><ul>
+<li>getline(): lee una línea completa, incluyendo espacios.</li>
+<li>do...while: ejecuta primero el bloque y después evalúa la condición.</li>
+<li>empty(): devuelve true cuando la cadena está vacía.</li>
+<li>string: tipo de dato utilizado para texto. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00205">205</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  205</span>                                        {</div>
+<div class="line"><span class="lineno">  206</span> </div>
+<div class="line"><span class="lineno">  207</span>    <span class="comment">/* Variable donde se almacenará el texto escrito. */</span></div>
+<div class="line"><span class="lineno">  208</span>    <span class="keywordtype">string</span> texto;</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span>    <span class="comment">/* Ejecuta al menos una vez la solicitud del texto. */</span></div>
+<div class="line"><span class="lineno">  211</span>    <span class="keywordflow">do</span> {</div>
+<div class="line"><span class="lineno">  212</span> </div>
+<div class="line"><span class="lineno">  213</span>        <span class="comment">/* Muestra el mensaje de solicitud. */</span></div>
+<div class="line"><span class="lineno">  214</span>        cout &lt;&lt; mensaje;</div>
+<div class="line"><span class="lineno">  215</span> </div>
+<div class="line"><span class="lineno">  216</span>        <span class="comment">/* Lee toda la línea escrita por el usuario. */</span></div>
+<div class="line"><span class="lineno">  217</span>        getline(cin, texto);</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>        <span class="comment">/* Comprueba si el usuario dejó el dato vacío. */</span></div>
+<div class="line"><span class="lineno">  220</span>        <span class="keywordflow">if</span> (texto.empty()) {</div>
+<div class="line"><span class="lineno">  221</span> </div>
+<div class="line"><span class="lineno">  222</span>            <span class="comment">/* Muestra un mensaje de validación. */</span></div>
+<div class="line"><span class="lineno">  223</span>            cout &lt;&lt; <span class="stringliteral">&quot;El dato no puede quedar vacio.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  224</span>        }</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>    <span class="comment">/* Repite mientras la cadena permanezca vacía. */</span></div>
+<div class="line"><span class="lineno">  227</span>    } <span class="keywordflow">while</span> (texto.empty());</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>    <span class="comment">/* Devuelve el texto válido. */</span></div>
+<div class="line"><span class="lineno">  230</span>    <span class="keywordflow">return</span> texto;</div>
+<div class="line"><span class="lineno">  231</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función principal y punto de inicio del programa. </p>
+<dl class="section return"><dt>Devuelve</dt><dd>0 si el programa finaliza correctamente.</dd></dl>
+<dl class="section user"><dt>Glosario de main()</dt><dd><ul>
+<li><a class="el" href="#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Función principal y punto de inicio del programa.">main()</a>: punto de entrada de un programa C++.</li>
+<li>const vector: colección que no puede modificarse después de crearse.</li>
+<li>queue: cola FIFO.</li>
+<li>do...while: repite el menú y evalúa la condición al final.</li>
+<li>switch: selecciona un bloque según el valor de una variable.</li>
+<li>case: opción específica dentro de switch.</li>
+<li>break: finaliza un case y evita pasar al siguiente.</li>
+<li>return 0: indica finalización correcta del programa. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00567">567</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  567</span>           {</div>
+<div class="line"><span class="lineno">  568</span> </div>
+<div class="line"><span class="lineno">  569</span>    <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  570</span><span class="comment">     * Primera estructura de datos:</span></div>
+<div class="line"><span class="lineno">  571</span><span class="comment">     * vector que almacena los productos disponibles.</span></div>
+<div class="line"><span class="lineno">  572</span><span class="comment">     */</span></div>
+<div class="line"><span class="lineno">  573</span>    <span class="keyword">const</span> vector&lt;Producto&gt; catalogo = {</div>
+<div class="line"><span class="lineno">  574</span> </div>
+<div class="line"><span class="lineno">  575</span>        <span class="comment">/* Producto 1: id, nombre y precio. */</span></div>
+<div class="line"><span class="lineno">  576</span>        {1, <span class="stringliteral">&quot;Pastel de chocolate&quot;</span>, 350.00},</div>
+<div class="line"><span class="lineno">  577</span> </div>
+<div class="line"><span class="lineno">  578</span>        <span class="comment">/* Producto 2: id, nombre y precio. */</span></div>
+<div class="line"><span class="lineno">  579</span>        {2, <span class="stringliteral">&quot;Pastel de tres leches&quot;</span>, 380.00},</div>
+<div class="line"><span class="lineno">  580</span> </div>
+<div class="line"><span class="lineno">  581</span>        <span class="comment">/* Producto 3: id, nombre y precio. */</span></div>
+<div class="line"><span class="lineno">  582</span>        {3, <span class="stringliteral">&quot;Caja de 6 cupcakes&quot;</span>, 180.00},</div>
+<div class="line"><span class="lineno">  583</span> </div>
+<div class="line"><span class="lineno">  584</span>        <span class="comment">/* Producto 4: id, nombre y precio. */</span></div>
+<div class="line"><span class="lineno">  585</span>        {4, <span class="stringliteral">&quot;Docena de galletas&quot;</span>, 150.00},</div>
+<div class="line"><span class="lineno">  586</span> </div>
+<div class="line"><span class="lineno">  587</span>        <span class="comment">/* Producto 5: id, nombre y precio. */</span></div>
+<div class="line"><span class="lineno">  588</span>        {5, <span class="stringliteral">&quot;Pay de queso&quot;</span>, 290.00}</div>
+<div class="line"><span class="lineno">  589</span>    };</div>
+<div class="line"><span class="lineno">  590</span> </div>
+<div class="line"><span class="lineno">  591</span>    <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  592</span><span class="comment">     * Segunda estructura de datos:</span></div>
+<div class="line"><span class="lineno">  593</span><span class="comment">     * queue que respeta el orden en que llegan los pedidos.</span></div>
+<div class="line"><span class="lineno">  594</span><span class="comment">     */</span></div>
+<div class="line"><span class="lineno">  595</span>    queue&lt;Pedido&gt; pedidosPendientes;</div>
+<div class="line"><span class="lineno">  596</span> </div>
+<div class="line"><span class="lineno">  597</span>    <span class="comment">/* Folio inicial para el primer pedido registrado. */</span></div>
+<div class="line"><span class="lineno">  598</span>    <span class="keywordtype">int</span> siguienteFolio = 1001;</div>
+<div class="line"><span class="lineno">  599</span> </div>
+<div class="line"><span class="lineno">  600</span>    <span class="comment">/* Contador de pedidos que ya fueron atendidos. */</span></div>
+<div class="line"><span class="lineno">  601</span>    <span class="keywordtype">int</span> pedidosAtendidos = 0;</div>
+<div class="line"><span class="lineno">  602</span> </div>
+<div class="line"><span class="lineno">  603</span>    <span class="comment">/* Acumulador del dinero generado por pedidos atendidos. */</span></div>
+<div class="line"><span class="lineno">  604</span>    <span class="keywordtype">double</span> ingresosTotales = 0.0;</div>
+<div class="line"><span class="lineno">  605</span> </div>
+<div class="line"><span class="lineno">  606</span>    <span class="comment">/* Variable donde se guardará la opción elegida en el menú. */</span></div>
+<div class="line"><span class="lineno">  607</span>    <span class="keywordtype">int</span> opcion;</div>
+<div class="line"><span class="lineno">  608</span> </div>
+<div class="line"><span class="lineno">  609</span>    <span class="comment">/* Imprime la línea superior del encabezado. */</span></div>
+<div class="line"><span class="lineno">  610</span>    cout &lt;&lt; <span class="stringliteral">&quot;============================================\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  611</span> </div>
+<div class="line"><span class="lineno">  612</span>    <span class="comment">/* Imprime el nombre del sistema. */</span></div>
+<div class="line"><span class="lineno">  613</span>    cout &lt;&lt; <span class="stringliteral">&quot;   REPOSTERIA DULCE ENCANTO - PEDIDOS\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  614</span> </div>
+<div class="line"><span class="lineno">  615</span>    <span class="comment">/* Imprime la línea inferior del encabezado. */</span></div>
+<div class="line"><span class="lineno">  616</span>    cout &lt;&lt; <span class="stringliteral">&quot;============================================\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  617</span> </div>
+<div class="line"><span class="lineno">  618</span>    <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  619</span><span class="comment">     * El menú se ejecuta al menos una vez y continúa</span></div>
+<div class="line"><span class="lineno">  620</span><span class="comment">     * hasta que el usuario seleccione la opción 0.</span></div>
+<div class="line"><span class="lineno">  621</span><span class="comment">     */</span></div>
+<div class="line"><span class="lineno">  622</span>    <span class="keywordflow">do</span> {</div>
+<div class="line"><span class="lineno">  623</span> </div>
+<div class="line"><span class="lineno">  624</span>        <span class="comment">/* Imprime todas las opciones disponibles. */</span></div>
+<div class="line"><span class="lineno">  625</span>        cout &lt;&lt; <span class="stringliteral">&quot;\n1. Ver catalogo\n&quot;</span></div>
+<div class="line"><span class="lineno">  626</span>             &lt;&lt; <span class="stringliteral">&quot;2. Registrar pedido\n&quot;</span></div>
+<div class="line"><span class="lineno">  627</span>             &lt;&lt; <span class="stringliteral">&quot;3. Consultar pedidos pendientes\n&quot;</span></div>
+<div class="line"><span class="lineno">  628</span>             &lt;&lt; <span class="stringliteral">&quot;4. Atender siguiente pedido\n&quot;</span></div>
+<div class="line"><span class="lineno">  629</span>             &lt;&lt; <span class="stringliteral">&quot;5. Ver resumen del dia\n&quot;</span></div>
+<div class="line"><span class="lineno">  630</span>             &lt;&lt; <span class="stringliteral">&quot;0. Salir\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  631</span> </div>
+<div class="line"><span class="lineno">  632</span>        <span class="comment">/* Solicita una opción válida entre 0 y 5. */</span></div>
+<div class="line"><span class="lineno">  633</span>        opcion = <a class="code hl_function" href="#a16144f7fb047bdf8f13b675e2d3ee87f">leerEntero</a>(<span class="stringliteral">&quot;Elige una opcion: &quot;</span>, 0, 5);</div>
+<div class="line"><span class="lineno">  634</span> </div>
+<div class="line"><span class="lineno">  635</span>        <span class="comment">/* Evalúa qué acción ejecutar según la opción elegida. */</span></div>
+<div class="line"><span class="lineno">  636</span>        <span class="keywordflow">switch</span> (opcion) {</div>
+<div class="line"><span class="lineno">  637</span> </div>
+<div class="line"><span class="lineno">  638</span>            <span class="comment">/* Opción 1: mostrar catálogo. */</span></div>
+<div class="line"><span class="lineno">  639</span>            <span class="keywordflow">case</span> 1:</div>
+<div class="line"><span class="lineno">  640</span> </div>
+<div class="line"><span class="lineno">  641</span>                <span class="comment">/* Llama a la función que imprime el catálogo. */</span></div>
+<div class="line"><span class="lineno">  642</span>                <a class="code hl_function" href="#a8260450ceb16b17d64d505e32af6f912">mostrarCatalogo</a>(catalogo);</div>
+<div class="line"><span class="lineno">  643</span> </div>
+<div class="line"><span class="lineno">  644</span>                <span class="comment">/* Finaliza este case. */</span></div>
+<div class="line"><span class="lineno">  645</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  646</span> </div>
+<div class="line"><span class="lineno">  647</span>            <span class="comment">/* Opción 2: registrar pedido. */</span></div>
+<div class="line"><span class="lineno">  648</span>            <span class="keywordflow">case</span> 2:</div>
+<div class="line"><span class="lineno">  649</span> </div>
+<div class="line"><span class="lineno">  650</span>                <span class="comment">/* Registra un pedido y lo agrega a la cola. */</span></div>
+<div class="line"><span class="lineno">  651</span>                <a class="code hl_function" href="#a2d3f9647329b82ca4df1649fc5ab436a">registrarPedido</a>(catalogo, pedidosPendientes, siguienteFolio);</div>
+<div class="line"><span class="lineno">  652</span> </div>
+<div class="line"><span class="lineno">  653</span>                <span class="comment">/* Finaliza este case. */</span></div>
+<div class="line"><span class="lineno">  654</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  655</span> </div>
+<div class="line"><span class="lineno">  656</span>            <span class="comment">/* Opción 3: consultar pedidos pendientes. */</span></div>
+<div class="line"><span class="lineno">  657</span>            <span class="keywordflow">case</span> 3:</div>
+<div class="line"><span class="lineno">  658</span> </div>
+<div class="line"><span class="lineno">  659</span>                <span class="comment">/* Muestra una copia de la cola de pedidos. */</span></div>
+<div class="line"><span class="lineno">  660</span>                <a class="code hl_function" href="#ae0900b4d418d66e1d82119b91f6b16e2">consultarPedidos</a>(pedidosPendientes);</div>
+<div class="line"><span class="lineno">  661</span> </div>
+<div class="line"><span class="lineno">  662</span>                <span class="comment">/* Finaliza este case. */</span></div>
+<div class="line"><span class="lineno">  663</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  664</span> </div>
+<div class="line"><span class="lineno">  665</span>            <span class="comment">/* Opción 4: atender el siguiente pedido. */</span></div>
+<div class="line"><span class="lineno">  666</span>            <span class="keywordflow">case</span> 4:</div>
+<div class="line"><span class="lineno">  667</span> </div>
+<div class="line"><span class="lineno">  668</span>                <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  669</span><span class="comment">                 * Atiende el primer pedido y actualiza</span></div>
+<div class="line"><span class="lineno">  670</span><span class="comment">                 * contador e ingresos.</span></div>
+<div class="line"><span class="lineno">  671</span><span class="comment">                 */</span></div>
+<div class="line"><span class="lineno">  672</span>                <a class="code hl_function" href="#aa71cba1061554cfacdaf6bad475e71f9">atenderPedido</a>(</div>
+<div class="line"><span class="lineno">  673</span>                    pedidosPendientes,</div>
+<div class="line"><span class="lineno">  674</span>                    pedidosAtendidos,</div>
+<div class="line"><span class="lineno">  675</span>                    ingresosTotales</div>
+<div class="line"><span class="lineno">  676</span>                );</div>
+<div class="line"><span class="lineno">  677</span> </div>
+<div class="line"><span class="lineno">  678</span>                <span class="comment">/* Finaliza este case. */</span></div>
+<div class="line"><span class="lineno">  679</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  680</span> </div>
+<div class="line"><span class="lineno">  681</span>            <span class="comment">/* Opción 5: mostrar resumen del día. */</span></div>
+<div class="line"><span class="lineno">  682</span>            <span class="keywordflow">case</span> 5:</div>
+<div class="line"><span class="lineno">  683</span> </div>
+<div class="line"><span class="lineno">  684</span>                <span class="comment">/* Imprime pedidos e ingresos. */</span></div>
+<div class="line"><span class="lineno">  685</span>                <a class="code hl_function" href="#a7ec5abd051c6ab813f825004a522faa9">mostrarResumen</a>(</div>
+<div class="line"><span class="lineno">  686</span>                    pedidosPendientes,</div>
+<div class="line"><span class="lineno">  687</span>                    pedidosAtendidos,</div>
+<div class="line"><span class="lineno">  688</span>                    ingresosTotales</div>
+<div class="line"><span class="lineno">  689</span>                );</div>
+<div class="line"><span class="lineno">  690</span> </div>
+<div class="line"><span class="lineno">  691</span>                <span class="comment">/* Finaliza este case. */</span></div>
+<div class="line"><span class="lineno">  692</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  693</span> </div>
+<div class="line"><span class="lineno">  694</span>            <span class="comment">/* Opción 0: salir del sistema. */</span></div>
+<div class="line"><span class="lineno">  695</span>            <span class="keywordflow">case</span> 0:</div>
+<div class="line"><span class="lineno">  696</span> </div>
+<div class="line"><span class="lineno">  697</span>                <span class="comment">/* Muestra el mensaje de despedida. */</span></div>
+<div class="line"><span class="lineno">  698</span>                cout &lt;&lt; <span class="stringliteral">&quot;\nGracias por usar el sistema. ¡Hasta pronto!\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  699</span> </div>
+<div class="line"><span class="lineno">  700</span>                <span class="comment">/* Finaliza este case. */</span></div>
+<div class="line"><span class="lineno">  701</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  702</span> </div>
+<div class="line"><span class="lineno">  703</span>            <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  704</span><span class="comment">             * Caso de respaldo.</span></div>
+<div class="line"><span class="lineno">  705</span><span class="comment">             * La validación de leerEntero impide llegar normalmente aquí.</span></div>
+<div class="line"><span class="lineno">  706</span><span class="comment">             */</span></div>
+<div class="line"><span class="lineno">  707</span>            <span class="keywordflow">default</span>:</div>
+<div class="line"><span class="lineno">  708</span> </div>
+<div class="line"><span class="lineno">  709</span>                <span class="comment">/* No realiza ninguna operación. */</span></div>
+<div class="line"><span class="lineno">  710</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  711</span>        }</div>
+<div class="line"><span class="lineno">  712</span> </div>
+<div class="line"><span class="lineno">  713</span>    <span class="comment">/* Repite mientras la opción elegida sea diferente de 0. */</span></div>
+<div class="line"><span class="lineno">  714</span>    } <span class="keywordflow">while</span> (opcion != 0);</div>
+<div class="line"><span class="lineno">  715</span> </div>
+<div class="line"><span class="lineno">  716</span>    <span class="comment">/* Indica al sistema operativo que el programa terminó correctamente. */</span></div>
+<div class="line"><span class="lineno">  717</span>    <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">  718</span>}</div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_a16144f7fb047bdf8f13b675e2d3ee87f"><div class="ttname"><a href="#a16144f7fb047bdf8f13b675e2d3ee87f">leerEntero</a></div><div class="ttdeci">int leerEntero(const string &amp;mensaje, int minimo, int maximo)</div><div class="ttdoc">Lee y valida un número entero dentro de un intervalo.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00149">Reposteria_Dulce_Encanto.cpp:149</a></div></div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_a2d3f9647329b82ca4df1649fc5ab436a"><div class="ttname"><a href="#a2d3f9647329b82ca4df1649fc5ab436a">registrarPedido</a></div><div class="ttdeci">void registrarPedido(const vector&lt; Producto &gt; &amp;catalogo, queue&lt; Pedido &gt; &amp;pedidosPendientes, int &amp;siguienteFolio)</div><div class="ttdoc">Registra un nuevo pedido y lo agrega a la cola de pendientes.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00351">Reposteria_Dulce_Encanto.cpp:351</a></div></div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_a7ec5abd051c6ab813f825004a522faa9"><div class="ttname"><a href="#a7ec5abd051c6ab813f825004a522faa9">mostrarResumen</a></div><div class="ttdeci">void mostrarResumen(const queue&lt; Pedido &gt; &amp;pedidosPendientes, int pedidosAtendidos, double ingresosTotales)</div><div class="ttdoc">Muestra un resumen general del día.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00534">Reposteria_Dulce_Encanto.cpp:534</a></div></div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_a8260450ceb16b17d64d505e32af6f912"><div class="ttname"><a href="#a8260450ceb16b17d64d505e32af6f912">mostrarCatalogo</a></div><div class="ttdeci">void mostrarCatalogo(const vector&lt; Producto &gt; &amp;catalogo)</div><div class="ttdoc">Muestra en consola todos los productos del catálogo.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00249">Reposteria_Dulce_Encanto.cpp:249</a></div></div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_aa71cba1061554cfacdaf6bad475e71f9"><div class="ttname"><a href="#aa71cba1061554cfacdaf6bad475e71f9">atenderPedido</a></div><div class="ttdeci">void atenderPedido(queue&lt; Pedido &gt; &amp;pedidosPendientes, int &amp;pedidosAtendidos, double &amp;ingresosTotales)</div><div class="ttdoc">Atiende el siguiente pedido respetando el orden FIFO.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00488">Reposteria_Dulce_Encanto.cpp:488</a></div></div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_ae0900b4d418d66e1d82119b91f6b16e2"><div class="ttname"><a href="#ae0900b4d418d66e1d82119b91f6b16e2">consultarPedidos</a></div><div class="ttdeci">void consultarPedidos(queue&lt; Pedido &gt; pedidosPendientes)</div><div class="ttdoc">Consulta todos los pedidos pendientes sin modificar la cola original.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00441">Reposteria_Dulce_Encanto.cpp:441</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a8260450ceb16b17d64d505e32af6f912" name="a8260450ceb16b17d64d505e32af6f912"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8260450ceb16b17d64d505e32af6f912">&#9670;&#160;</a></span>mostrarCatalogo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mostrarCatalogo </td>
+          <td>(</td>
+          <td class="paramtype">const vector&lt; <a class="el" href="struct_producto.html">Producto</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>catalogo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Muestra en consola todos los productos del catálogo. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">catalogo</td><td>Vector de productos que se desea imprimir.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>Glosario de mostrarCatalogo()</dt><dd><ul>
+<li>void: indica que la función no devuelve un valor.</li>
+<li>vector: contenedor dinámico de elementos.</li>
+<li>const vector&lt;Producto&gt;&amp;: recibe el vector sin copiarlo y sin modificarlo.</li>
+<li>left: alinea el contenido hacia la izquierda.</li>
+<li>setw(): define el ancho de una columna.</li>
+<li>fixed: usa notación decimal fija.</li>
+<li>setprecision(2): muestra dos cifras decimales.</li>
+<li>for basado en rango: recorre directamente todos los elementos. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00249">249</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  249</span>                                                       {</div>
+<div class="line"><span class="lineno">  250</span> </div>
+<div class="line"><span class="lineno">  251</span>    <span class="comment">/* Imprime el encabezado principal del catálogo. */</span></div>
+<div class="line"><span class="lineno">  252</span>    cout &lt;&lt; <span class="stringliteral">&quot;\n========== CATALOGO DE REPOSTERIA ==========\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  253</span> </div>
+<div class="line"><span class="lineno">  254</span>    <span class="comment">/* Imprime los títulos de las columnas con espacios definidos. */</span></div>
+<div class="line"><span class="lineno">  255</span>    cout &lt;&lt; left &lt;&lt; setw(6) &lt;&lt; <span class="stringliteral">&quot;ID&quot;</span> &lt;&lt; setw(28) &lt;&lt; <span class="stringliteral">&quot;Producto&quot;</span> &lt;&lt; <span class="stringliteral">&quot;Precio\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  256</span> </div>
+<div class="line"><span class="lineno">  257</span>    <span class="comment">/* Imprime una línea visual de separación. */</span></div>
+<div class="line"><span class="lineno">  258</span>    cout &lt;&lt; <span class="stringliteral">&quot;--------------------------------------------\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  259</span> </div>
+<div class="line"><span class="lineno">  260</span>    <span class="comment">/* Configura cout para mostrar los precios con dos decimales. */</span></div>
+<div class="line"><span class="lineno">  261</span>    cout &lt;&lt; fixed &lt;&lt; setprecision(2);</div>
+<div class="line"><span class="lineno">  262</span> </div>
+<div class="line"><span class="lineno">  263</span>    <span class="comment">/* Recorre cada producto almacenado en el vector. */</span></div>
+<div class="line"><span class="lineno">  264</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <a class="code hl_struct" href="struct_producto.html">Producto</a>&amp; producto : catalogo) {</div>
+<div class="line"><span class="lineno">  265</span> </div>
+<div class="line"><span class="lineno">  266</span>        <span class="comment">/* Imprime id, nombre y precio del producto actual. */</span></div>
+<div class="line"><span class="lineno">  267</span>        cout &lt;&lt; left &lt;&lt; setw(6) &lt;&lt; producto.id &lt;&lt; setw(28) &lt;&lt; producto.nombre</div>
+<div class="line"><span class="lineno">  268</span>             &lt;&lt; <span class="stringliteral">&quot;$&quot;</span> &lt;&lt; producto.precio &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><span class="lineno">  269</span>    }</div>
+<div class="line"><span class="lineno">  270</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a7a06b5dd3d2e8e43c4c86e20f1c68824" name="a7a06b5dd3d2e8e43c4c86e20f1c68824"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a06b5dd3d2e8e43c4c86e20f1c68824">&#9670;&#160;</a></span>mostrarPedido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mostrarPedido </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_pedido.html">Pedido</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pedido</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Muestra la información completa de un pedido. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pedido</td><td><a class="el" href="struct_pedido.html" title="Representa un pedido completo de un cliente.">Pedido</a> que se desea imprimir.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>Glosario de mostrarPedido()</dt><dd><ul>
+<li>const <a class="el" href="struct_pedido.html" title="Representa un pedido completo de un cliente.">Pedido</a>&amp;: referencia de solo lectura a un pedido.</li>
+<li>detalle: elemento individual del vector de productos.</li>
+<li>multiplicación precio*cantidad: calcula el subtotal.</li>
+<li>setprecision(2): limita la salida monetaria a dos decimales. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00316">316</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  316</span>                                         {</div>
+<div class="line"><span class="lineno">  317</span> </div>
+<div class="line"><span class="lineno">  318</span>    <span class="comment">/* Imprime el folio y el nombre del cliente. */</span></div>
+<div class="line"><span class="lineno">  319</span>    cout &lt;&lt; <span class="stringliteral">&quot;\nFolio: &quot;</span> &lt;&lt; pedido.<a class="code hl_variable" href="struct_pedido.html#af97f88d26eb83f33045bc510f793cd22">folio</a> &lt;&lt; <span class="stringliteral">&quot; | Cliente: &quot;</span> &lt;&lt; pedido.<a class="code hl_variable" href="struct_pedido.html#a57d7d4022222d41a6427e72e2ad90fe6">cliente</a> &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><span class="lineno">  320</span> </div>
+<div class="line"><span class="lineno">  321</span>    <span class="comment">/* Recorre todos los productos agregados al pedido. */</span></div>
+<div class="line"><span class="lineno">  322</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <a class="code hl_struct" href="struct_detalle_pedido.html">DetallePedido</a>&amp; detalle : pedido.<a class="code hl_variable" href="struct_pedido.html#a20aca18cea2211dd2b2aa93e1f69130d">productos</a>) {</div>
+<div class="line"><span class="lineno">  323</span> </div>
+<div class="line"><span class="lineno">  324</span>        <span class="comment">/* Imprime cantidad, nombre y subtotal de cada producto. */</span></div>
+<div class="line"><span class="lineno">  325</span>        cout &lt;&lt; <span class="stringliteral">&quot;  - &quot;</span> &lt;&lt; detalle.<a class="code hl_variable" href="struct_detalle_pedido.html#af14800b929bc04d3968f9a6b8b213280">cantidad</a> &lt;&lt; <span class="stringliteral">&quot; x &quot;</span> &lt;&lt; detalle.<a class="code hl_variable" href="struct_detalle_pedido.html#af921e17e868a9370fe30f13a0c24456a">producto</a>.<a class="code hl_variable" href="struct_producto.html#a84dfdcfef25fb007c3b2b8dfa552901a">nombre</a></div>
+<div class="line"><span class="lineno">  326</span>             &lt;&lt; <span class="stringliteral">&quot; ($&quot;</span> &lt;&lt; fixed &lt;&lt; setprecision(2)</div>
+<div class="line"><span class="lineno">  327</span>             &lt;&lt; detalle.<a class="code hl_variable" href="struct_detalle_pedido.html#af921e17e868a9370fe30f13a0c24456a">producto</a>.<a class="code hl_variable" href="struct_producto.html#a84e3fd2657f71d8fd38c9d29ee0387c3">precio</a> * detalle.<a class="code hl_variable" href="struct_detalle_pedido.html#af14800b929bc04d3968f9a6b8b213280">cantidad</a> &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  328</span>    }</div>
+<div class="line"><span class="lineno">  329</span> </div>
+<div class="line"><span class="lineno">  330</span>    <span class="comment">/* Imprime el total general del pedido. */</span></div>
+<div class="line"><span class="lineno">  331</span>    cout &lt;&lt; <span class="stringliteral">&quot;Total: $&quot;</span> &lt;&lt; fixed &lt;&lt; setprecision(2) &lt;&lt; pedido.<a class="code hl_variable" href="struct_pedido.html#abeacd6a1a88d21b9151bce25a7409f21">total</a> &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><span class="lineno">  332</span>}</div>
+<div class="ttc" id="astruct_detalle_pedido_html"><div class="ttname"><a href="struct_detalle_pedido.html">DetallePedido</a></div><div class="ttdoc">Representa un producto específico agregado a un pedido.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00084">Reposteria_Dulce_Encanto.cpp:84</a></div></div>
+<div class="ttc" id="astruct_detalle_pedido_html_af14800b929bc04d3968f9a6b8b213280"><div class="ttname"><a href="struct_detalle_pedido.html#af14800b929bc04d3968f9a6b8b213280">DetallePedido::cantidad</a></div><div class="ttdeci">int cantidad</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00090">Reposteria_Dulce_Encanto.cpp:90</a></div></div>
+<div class="ttc" id="astruct_detalle_pedido_html_af921e17e868a9370fe30f13a0c24456a"><div class="ttname"><a href="struct_detalle_pedido.html#af921e17e868a9370fe30f13a0c24456a">DetallePedido::producto</a></div><div class="ttdeci">Producto producto</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00087">Reposteria_Dulce_Encanto.cpp:87</a></div></div>
+<div class="ttc" id="astruct_pedido_html_a20aca18cea2211dd2b2aa93e1f69130d"><div class="ttname"><a href="struct_pedido.html#a20aca18cea2211dd2b2aa93e1f69130d">Pedido::productos</a></div><div class="ttdeci">vector&lt; DetallePedido &gt; productos</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00117">Reposteria_Dulce_Encanto.cpp:117</a></div></div>
+<div class="ttc" id="astruct_pedido_html_a57d7d4022222d41a6427e72e2ad90fe6"><div class="ttname"><a href="struct_pedido.html#a57d7d4022222d41a6427e72e2ad90fe6">Pedido::cliente</a></div><div class="ttdeci">string cliente</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00114">Reposteria_Dulce_Encanto.cpp:114</a></div></div>
+<div class="ttc" id="astruct_pedido_html_af97f88d26eb83f33045bc510f793cd22"><div class="ttname"><a href="struct_pedido.html#af97f88d26eb83f33045bc510f793cd22">Pedido::folio</a></div><div class="ttdeci">int folio</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00111">Reposteria_Dulce_Encanto.cpp:111</a></div></div>
+<div class="ttc" id="astruct_producto_html_a84dfdcfef25fb007c3b2b8dfa552901a"><div class="ttname"><a href="struct_producto.html#a84dfdcfef25fb007c3b2b8dfa552901a">Producto::nombre</a></div><div class="ttdeci">string nombre</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00066">Reposteria_Dulce_Encanto.cpp:66</a></div></div>
+<div class="ttc" id="astruct_producto_html_a84e3fd2657f71d8fd38c9d29ee0387c3"><div class="ttname"><a href="struct_producto.html#a84e3fd2657f71d8fd38c9d29ee0387c3">Producto::precio</a></div><div class="ttdeci">double precio</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00069">Reposteria_Dulce_Encanto.cpp:69</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a7ec5abd051c6ab813f825004a522faa9" name="a7ec5abd051c6ab813f825004a522faa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ec5abd051c6ab813f825004a522faa9">&#9670;&#160;</a></span>mostrarResumen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mostrarResumen </td>
+          <td>(</td>
+          <td class="paramtype">const queue&lt; <a class="el" href="struct_pedido.html">Pedido</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pedidosPendientes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pedidosAtendidos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>ingresosTotales</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Muestra un resumen general del día. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pedidosPendientes</td><td>Cola actual de pedidos pendientes. </td></tr>
+    <tr><td class="paramname">pedidosAtendidos</td><td>Número de pedidos atendidos. </td></tr>
+    <tr><td class="paramname">ingresosTotales</td><td>Dinero acumulado por los pedidos atendidos.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>Glosario de mostrarResumen()</dt><dd><ul>
+<li>const queue&lt;Pedido&gt;&amp;: referencia de solo lectura a la cola.</li>
+<li>size(): devuelve la cantidad de pedidos pendientes.</li>
+<li>fixed: usa formato decimal fijo.</li>
+<li>setprecision(2): muestra dos decimales. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00534">534</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  535</span>                                                                  {</div>
+<div class="line"><span class="lineno">  536</span> </div>
+<div class="line"><span class="lineno">  537</span>    <span class="comment">/* Imprime el encabezado del resumen. */</span></div>
+<div class="line"><span class="lineno">  538</span>    cout &lt;&lt; <span class="stringliteral">&quot;\n========== RESUMEN DEL DIA ==========\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  539</span> </div>
+<div class="line"><span class="lineno">  540</span>    <span class="comment">/* Imprime cuántos pedidos ya se atendieron. */</span></div>
+<div class="line"><span class="lineno">  541</span>    cout &lt;&lt; <span class="stringliteral">&quot;Pedidos atendidos:  &quot;</span> &lt;&lt; pedidosAtendidos &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><span class="lineno">  542</span> </div>
+<div class="line"><span class="lineno">  543</span>    <span class="comment">/* Imprime cuántos pedidos siguen en espera. */</span></div>
+<div class="line"><span class="lineno">  544</span>    cout &lt;&lt; <span class="stringliteral">&quot;Pedidos pendientes: &quot;</span> &lt;&lt; pedidosPendientes.size() &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><span class="lineno">  545</span> </div>
+<div class="line"><span class="lineno">  546</span>    <span class="comment">/* Imprime los ingresos acumulados con dos decimales. */</span></div>
+<div class="line"><span class="lineno">  547</span>    cout &lt;&lt; <span class="stringliteral">&quot;Ingresos obtenidos: $&quot;</span> &lt;&lt; fixed &lt;&lt; setprecision(2)</div>
+<div class="line"><span class="lineno">  548</span>         &lt;&lt; ingresosTotales &lt;&lt; <span class="charliteral">&#39;\n&#39;</span>;</div>
+<div class="line"><span class="lineno">  549</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a2d3f9647329b82ca4df1649fc5ab436a" name="a2d3f9647329b82ca4df1649fc5ab436a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d3f9647329b82ca4df1649fc5ab436a">&#9670;&#160;</a></span>registrarPedido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void registrarPedido </td>
+          <td>(</td>
+          <td class="paramtype">const vector&lt; <a class="el" href="struct_producto.html">Producto</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>catalogo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">queue&lt; <a class="el" href="struct_pedido.html">Pedido</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pedidosPendientes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>siguienteFolio</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Registra un nuevo pedido y lo agrega a la cola de pendientes. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">catalogo</td><td>Catálogo disponible para seleccionar productos. </td></tr>
+    <tr><td class="paramname">pedidosPendientes</td><td>Cola donde se almacenará el pedido. </td></tr>
+    <tr><td class="paramname">siguienteFolio</td><td>Número que se utilizará como folio.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section user"><dt>Glosario de registrarPedido()</dt><dd><ul>
+<li>queue&lt;Pedido&gt;&amp;: referencia a la cola real de pedidos.</li>
+<li>int&amp;: referencia a un entero que puede ser modificado.</li>
+<li>static_cast&lt;int&gt;(): conversión explícita a tipo int.</li>
+<li>push_back(): agrega un elemento al final de un vector.</li>
+<li>-&gt;: accede a un miembro mediante un puntero.</li>
+<li>push(): agrega un elemento al final de una queue.</li>
+<li>++: incrementa una variable en una unidad. </li>
+</ul>
+</dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html#l00351">351</a> del archivo <a class="el" href="_reposteria___dulce___encanto_8cpp_source.html">Reposteria_Dulce_Encanto.cpp</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  352</span>                                                                            {</div>
+<div class="line"><span class="lineno">  353</span> </div>
+<div class="line"><span class="lineno">  354</span>    <span class="comment">/* Crea un objeto vacío para construir el nuevo pedido. */</span></div>
+<div class="line"><span class="lineno">  355</span>    <a class="code hl_struct" href="struct_pedido.html">Pedido</a> nuevoPedido;</div>
+<div class="line"><span class="lineno">  356</span> </div>
+<div class="line"><span class="lineno">  357</span>    <span class="comment">/* Asigna al pedido el folio consecutivo actual. */</span></div>
+<div class="line"><span class="lineno">  358</span>    nuevoPedido.<a class="code hl_variable" href="struct_pedido.html#af97f88d26eb83f33045bc510f793cd22">folio</a> = siguienteFolio;</div>
+<div class="line"><span class="lineno">  359</span> </div>
+<div class="line"><span class="lineno">  360</span>    <span class="comment">/* Solicita y guarda el nombre del cliente. */</span></div>
+<div class="line"><span class="lineno">  361</span>    nuevoPedido.<a class="code hl_variable" href="struct_pedido.html#a57d7d4022222d41a6427e72e2ad90fe6">cliente</a> = <a class="code hl_function" href="#a9a2f3b33b06f6d7c5472b9a941811767">leerTexto</a>(<span class="stringliteral">&quot;Nombre del cliente: &quot;</span>);</div>
+<div class="line"><span class="lineno">  362</span> </div>
+<div class="line"><span class="lineno">  363</span>    <span class="comment">/* Inicializa el total del pedido en cero. */</span></div>
+<div class="line"><span class="lineno">  364</span>    nuevoPedido.<a class="code hl_variable" href="struct_pedido.html#abeacd6a1a88d21b9151bce25a7409f21">total</a> = 0.0;</div>
+<div class="line"><span class="lineno">  365</span> </div>
+<div class="line"><span class="lineno">  366</span>    <span class="comment">/* Controla si el usuario quiere seguir agregando productos. */</span></div>
+<div class="line"><span class="lineno">  367</span>    <span class="keywordtype">int</span> agregarOtro = 1;</div>
+<div class="line"><span class="lineno">  368</span> </div>
+<div class="line"><span class="lineno">  369</span>    <span class="comment">/* Repite mientras la opción sea 1. */</span></div>
+<div class="line"><span class="lineno">  370</span>    <span class="keywordflow">while</span> (agregarOtro == 1) {</div>
+<div class="line"><span class="lineno">  371</span> </div>
+<div class="line"><span class="lineno">  372</span>        <span class="comment">/* Muestra al usuario todos los productos disponibles. */</span></div>
+<div class="line"><span class="lineno">  373</span>        <a class="code hl_function" href="#a8260450ceb16b17d64d505e32af6f912">mostrarCatalogo</a>(catalogo);</div>
+<div class="line"><span class="lineno">  374</span> </div>
+<div class="line"><span class="lineno">  375</span>        <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  376</span><span class="comment">         * Solicita un ID válido.</span></div>
+<div class="line"><span class="lineno">  377</span><span class="comment">         * catalogo.size() devuelve size_t, por eso se convierte a int.</span></div>
+<div class="line"><span class="lineno">  378</span><span class="comment">         */</span></div>
+<div class="line"><span class="lineno">  379</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> <span class="keywordtype">id</span> = <a class="code hl_function" href="#a16144f7fb047bdf8f13b675e2d3ee87f">leerEntero</a>(<span class="stringliteral">&quot;Selecciona el ID del producto: &quot;</span>, 1,</div>
+<div class="line"><span class="lineno">  380</span>                                  <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(catalogo.size()));</div>
+<div class="line"><span class="lineno">  381</span> </div>
+<div class="line"><span class="lineno">  382</span>        <span class="comment">/* Solicita una cantidad entre 1 y 50 unidades. */</span></div>
+<div class="line"><span class="lineno">  383</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> cantidad = <a class="code hl_function" href="#a16144f7fb047bdf8f13b675e2d3ee87f">leerEntero</a>(<span class="stringliteral">&quot;Cantidad: &quot;</span>, 1, 50);</div>
+<div class="line"><span class="lineno">  384</span> </div>
+<div class="line"><span class="lineno">  385</span>        <span class="comment">/* Busca el producto correspondiente al ID seleccionado. */</span></div>
+<div class="line"><span class="lineno">  386</span>        <span class="keyword">const</span> <a class="code hl_struct" href="struct_producto.html">Producto</a>* seleccionado = <a class="code hl_function" href="#a5c7d6a25ebaf10648a4749dcbe21f17d">buscarProducto</a>(catalogo, <span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  387</span> </div>
+<div class="line"><span class="lineno">  388</span>        <span class="comment">/* Comprueba que la búsqueda haya encontrado un producto. */</span></div>
+<div class="line"><span class="lineno">  389</span>        <span class="keywordflow">if</span> (seleccionado != <span class="keyword">nullptr</span>) {</div>
+<div class="line"><span class="lineno">  390</span> </div>
+<div class="line"><span class="lineno">  391</span>            <span class="comment">/*</span></div>
+<div class="line"><span class="lineno">  392</span><span class="comment">             * Agrega al vector de detalles una copia del producto</span></div>
+<div class="line"><span class="lineno">  393</span><span class="comment">             * junto con la cantidad solicitada.</span></div>
+<div class="line"><span class="lineno">  394</span><span class="comment">             */</span></div>
+<div class="line"><span class="lineno">  395</span>            nuevoPedido.<a class="code hl_variable" href="struct_pedido.html#a20aca18cea2211dd2b2aa93e1f69130d">productos</a>.push_back({*seleccionado, cantidad});</div>
+<div class="line"><span class="lineno">  396</span> </div>
+<div class="line"><span class="lineno">  397</span>            <span class="comment">/* Suma el subtotal del producto al total del pedido. */</span></div>
+<div class="line"><span class="lineno">  398</span>            nuevoPedido.<a class="code hl_variable" href="struct_pedido.html#abeacd6a1a88d21b9151bce25a7409f21">total</a> += seleccionado-&gt;<a class="code hl_variable" href="struct_producto.html#a84e3fd2657f71d8fd38c9d29ee0387c3">precio</a> * cantidad;</div>
+<div class="line"><span class="lineno">  399</span> </div>
+<div class="line"><span class="lineno">  400</span>            <span class="comment">/* Confirma que el producto se agregó. */</span></div>
+<div class="line"><span class="lineno">  401</span>            cout &lt;&lt; <span class="stringliteral">&quot;Producto agregado correctamente.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  402</span>        }</div>
+<div class="line"><span class="lineno">  403</span> </div>
+<div class="line"><span class="lineno">  404</span>        <span class="comment">/* Pregunta si desea agregar otro producto. */</span></div>
+<div class="line"><span class="lineno">  405</span>        agregarOtro = <a class="code hl_function" href="#a16144f7fb047bdf8f13b675e2d3ee87f">leerEntero</a>(</div>
+<div class="line"><span class="lineno">  406</span>            <span class="stringliteral">&quot;¿Agregar otro producto? (1 = Si, 0 = No): &quot;</span>, 0, 1</div>
+<div class="line"><span class="lineno">  407</span>        );</div>
+<div class="line"><span class="lineno">  408</span>    }</div>
+<div class="line"><span class="lineno">  409</span> </div>
+<div class="line"><span class="lineno">  410</span>    <span class="comment">/* Inserta el pedido completo al final de la cola FIFO. */</span></div>
+<div class="line"><span class="lineno">  411</span>    pedidosPendientes.push(nuevoPedido);</div>
+<div class="line"><span class="lineno">  412</span> </div>
+<div class="line"><span class="lineno">  413</span>    <span class="comment">/* Incrementa el folio para que el siguiente pedido sea diferente. */</span></div>
+<div class="line"><span class="lineno">  414</span>    ++siguienteFolio;</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>    <span class="comment">/* Confirma el registro del pedido. */</span></div>
+<div class="line"><span class="lineno">  417</span>    cout &lt;&lt; <span class="stringliteral">&quot;\nPedido registrado con exito.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  418</span> </div>
+<div class="line"><span class="lineno">  419</span>    <span class="comment">/* Muestra en pantalla el pedido recién registrado. */</span></div>
+<div class="line"><span class="lineno">  420</span>    <a class="code hl_function" href="#a7a06b5dd3d2e8e43c4c86e20f1c68824">mostrarPedido</a>(nuevoPedido);</div>
+<div class="line"><span class="lineno">  421</span>}</div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_a5c7d6a25ebaf10648a4749dcbe21f17d"><div class="ttname"><a href="#a5c7d6a25ebaf10648a4749dcbe21f17d">buscarProducto</a></div><div class="ttdeci">const Producto * buscarProducto(const vector&lt; Producto &gt; &amp;catalogo, int id)</div><div class="ttdoc">Busca un producto por su identificador.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00287">Reposteria_Dulce_Encanto.cpp:287</a></div></div>
+<div class="ttc" id="a_reposteria___dulce___encanto_8cpp_html_a9a2f3b33b06f6d7c5472b9a941811767"><div class="ttname"><a href="#a9a2f3b33b06f6d7c5472b9a941811767">leerTexto</a></div><div class="ttdeci">string leerTexto(const string &amp;mensaje)</div><div class="ttdoc">Lee una cadena de texto y evita campos vacíos.</div><div class="ttdef"><b>Definition</b> <a href="_reposteria___dulce___encanto_8cpp_source.html#l00205">Reposteria_Dulce_Encanto.cpp:205</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="_reposteria___dulce___encanto_8cpp.html">Reposteria_Dulce_Encanto.cpp</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

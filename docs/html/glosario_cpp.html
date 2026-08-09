@@ -1,0 +1,234 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Reposteria Dulce Encanto: Glosario general del archivo C++</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Reposteria Dulce Encanto<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('glosario_cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Glosario general del archivo C++ </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><h1 class="doxsection"><a class="anchor" id="glosario_tipos"></a>
+Tipos y estructuras</h1>
+<ul>
+<li><b>int:</b> número entero.</li>
+<li><b>double:</b> número decimal.</li>
+<li><b>string:</b> cadena de texto.</li>
+<li><b>struct:</b> tipo definido por el programador que agrupa datos.</li>
+<li><b><a class="el" href="struct_producto.html" title="Representa un producto disponible en la repostería.">Producto</a>:</b> estructura con id, nombre y precio.</li>
+<li><b><a class="el" href="struct_detalle_pedido.html" title="Representa un producto específico agregado a un pedido.">DetallePedido</a>:</b> estructura con un <a class="el" href="struct_producto.html" title="Representa un producto disponible en la repostería.">Producto</a> y una cantidad.</li>
+<li><b><a class="el" href="struct_pedido.html" title="Representa un pedido completo de un cliente.">Pedido</a>:</b> estructura con folio, cliente, productos y total.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_contenedores"></a>
+Contenedores</h1>
+<ul>
+<li><b>vector:</b> colección dinámica que permite almacenar varios elementos.</li>
+<li><b>queue:</b> cola que trabaja bajo la regla FIFO.</li>
+<li><b>FIFO:</b> First In, First Out; primero en entrar, primero en salir.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_referencias"></a>
+Referencias y punteros</h1>
+<ul>
+<li><b>&amp; en parámetros:</b> permite trabajar con la variable original sin copiarla.</li>
+<li><b>const &amp;:</b> referencia que no permite modificar el objeto.</li>
+<li><b>puntero:</b> variable que guarda una dirección de memoria.</li>
+<li><b>nullptr:</b> puntero que no apunta a ningún objeto válido.</li>
+<li><b>-&gt;:</b> operador para acceder a miembros mediante un puntero.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_vector"></a>
+Operaciones de vector</h1>
+<ul>
+<li><b>push_back():</b> agrega un elemento al final.</li>
+<li><b>size():</b> devuelve la cantidad de elementos.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_queue"></a>
+Operaciones de queue</h1>
+<ul>
+<li><b>push():</b> agrega un elemento al final.</li>
+<li><b>front():</b> obtiene el elemento del frente.</li>
+<li><b>pop():</b> elimina el elemento del frente.</li>
+<li><b>empty():</b> indica si la cola está vacía.</li>
+<li><b>size():</b> devuelve la cantidad de elementos.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_io"></a>
+Entrada y salida</h1>
+<ul>
+<li><b>cin:</b> entrada estándar desde teclado.</li>
+<li><b>cout:</b> salida estándar hacia consola.</li>
+<li><b>getline():</b> lee una línea completa de texto.</li>
+<li><b>cin.clear():</b> limpia un error de entrada.</li>
+<li><b>cin.ignore():</b> descarta caracteres del buffer.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_formato"></a>
+Formato</h1>
+<ul>
+<li><b>setw():</b> establece ancho de impresión.</li>
+<li><b>left:</b> alinea texto a la izquierda.</li>
+<li><b>fixed:</b> usa notación decimal fija.</li>
+<li><b>setprecision(2):</b> muestra dos decimales.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_control"></a>
+Control de flujo</h1>
+<ul>
+<li><b>if:</b> ejecuta código cuando una condición es verdadera.</li>
+<li><b>while:</b> repite código mientras una condición sea verdadera.</li>
+<li><b>do...while:</b> ejecuta primero y evalúa la condición después.</li>
+<li><b>for:</b> permite recorrer una secuencia.</li>
+<li><b>switch:</b> selecciona entre varias opciones.</li>
+<li><b>case:</b> representa una opción de switch.</li>
+<li><b>break:</b> finaliza un case.</li>
+<li><b>return:</b> termina una función y opcionalmente devuelve un valor.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_operadores"></a>
+Operadores importantes</h1>
+<ul>
+<li>**==:** compara igualdad.</li>
+<li><b>!=:</b> compara diferencia.</li>
+<li><b>&amp;&amp;:</b> AND lógico.</li>
+<li><b>+=:</b> suma y asigna.</li>
+<li><b>++:</b> incrementa en uno.</li>
+<li><b>*:</b> multiplicación; también puede declarar/desreferenciar punteros según el contexto.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="glosario_funciones"></a>
+Funciones del programa</h1>
+<ul>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#a16144f7fb047bdf8f13b675e2d3ee87f" title="Lee y valida un número entero dentro de un intervalo.">leerEntero()</a>:</b> valida números enteros.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#a9a2f3b33b06f6d7c5472b9a941811767" title="Lee una cadena de texto y evita campos vacíos.">leerTexto()</a>:</b> valida texto no vacío.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#a8260450ceb16b17d64d505e32af6f912" title="Muestra en consola todos los productos del catálogo.">mostrarCatalogo()</a>:</b> imprime los productos.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#a5c7d6a25ebaf10648a4749dcbe21f17d" title="Busca un producto por su identificador.">buscarProducto()</a>:</b> localiza un producto por id.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#a7a06b5dd3d2e8e43c4c86e20f1c68824" title="Muestra la información completa de un pedido.">mostrarPedido()</a>:</b> imprime un pedido completo.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#a2d3f9647329b82ca4df1649fc5ab436a" title="Registra un nuevo pedido y lo agrega a la cola de pendientes.">registrarPedido()</a>:</b> crea un pedido y lo encola.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#ae0900b4d418d66e1d82119b91f6b16e2" title="Consulta todos los pedidos pendientes sin modificar la cola original.">consultarPedidos()</a>:</b> muestra la cola sin alterar la original.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#aa71cba1061554cfacdaf6bad475e71f9" title="Atiende el siguiente pedido respetando el orden FIFO.">atenderPedido()</a>:</b> elimina y procesa el pedido más antiguo.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#a7ec5abd051c6ab813f825004a522faa9" title="Muestra un resumen general del día.">mostrarResumen()</a>:</b> presenta pedidos e ingresos.</li>
+<li><b><a class="el" href="_reposteria___dulce___encanto_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Función principal y punto de inicio del programa.">main()</a>:</b> controla el menú principal. </li>
+</ul>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

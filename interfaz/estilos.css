@@ -1,0 +1,1453 @@
+/**
+ * @file estilos.css
+ * @brief Diseño visual de la interfaz Dulce Encanto.
+ *
+ * @details
+ * Este archivo define colores, tipografías, tamaños, distribución,
+ * animaciones, tarjetas, carrito, modales y comportamiento responsive.
+ *
+ * @par Glosario general de CSS
+ * - selector: indica qué elementos HTML recibirán estilos.
+ * - propiedad: característica visual que se desea modificar.
+ * - valor: configuración asignada a una propiedad.
+ * - var(): utiliza una variable CSS.
+ * - flex: modelo de distribución en una dimensión.
+ * - grid: modelo de distribución en filas y columnas.
+ * - hover: estado cuando el cursor está sobre un elemento.
+ * - position: determina cómo se posiciona un elemento.
+ * - z-index: controla qué elemento aparece encima de otro.
+ * - media query: adapta estilos según el tamaño de pantalla.
+ */
+
+/* ==========================================================
+   VARIABLES
+   ========================================================== */
+
+/**
+ * @brief Variables globales de identidad visual.
+ *
+ * @par Glosario
+ * - :root: representa el elemento raíz del documento.
+ * - --nombre: crea una variable CSS personalizada.
+ */
+:root {
+    --wine: #6b2737; /* Vino principal. */
+    --wine-dark: #421a24; /* Vino oscuro. */
+    --rose: #b86c7d; /* Rosa principal. */
+    --rose-light: #e7bec7; /* Rosa claro. */
+    --cream: #fbf7f2; /* Fondo crema. */
+    --cream-dark: #f3e9df; /* Crema oscuro. */
+    --gold: #b58b55; /* Dorado para detalles. */
+    --brown: #30231f; /* Marrón de texto. */
+    --gray: #726761; /* Gris secundario. */
+    --white: #ffffff; /* Blanco. */
+    --border: #e9ded6; /* Color estándar de bordes. */
+    --shadow: 0 20px 60px rgba(62, 35, 30, 0.10); /* Sombra reutilizable. */
+}
+
+/* Selecciona todos los elementos. */
+* {
+    margin: 0; /* Elimina margen predeterminado. */
+    padding: 0; /* Elimina relleno predeterminado. */
+    box-sizing: border-box; /* Incluye padding y border dentro del tamaño total. */
+}
+
+/* Configura el documento completo. */
+html {
+    scroll-behavior: smooth; /* Desplazamiento suave hacia anclas. */
+}
+
+/* Estilo general del cuerpo. */
+body {
+    font-family: "DM Sans", sans-serif; /* Fuente principal. */
+    color: var(--brown); /* Color del texto. */
+    background: var(--cream); /* Fondo general. */
+}
+
+/* Aplica la misma fuente a controles. */
+button,
+input,
+select,
+textarea {
+    font-family: inherit; /* Hereda la fuente del elemento padre. */
+}
+
+/* Configuración general de botones. */
+button {
+    cursor: pointer; /* Muestra mano al pasar sobre un botón. */
+}
+
+/* Configuración general de imágenes. */
+img {
+    width: 100%; /* Ocupa el ancho disponible. */
+    display: block; /* Evita espacio de línea debajo de imágenes. */
+}
+
+/* Configuración general de enlaces. */
+a {
+    color: inherit; /* Hereda el color del contenedor. */
+    text-decoration: none; /* Elimina subrayado predeterminado. */
+}
+
+
+/* ==========================================================
+   BARRA SUPERIOR
+   ========================================================== */
+
+/**
+ * @brief Estilo de la franja informativa.
+ */
+.top-bar {
+    background: var(--wine-dark); /* Fondo vino oscuro. */
+    color: #f9e8e7; /* Texto rosa muy claro. */
+    text-align: center; /* Centra el texto. */
+    font-size: 12px; /* Tamaño pequeño. */
+    letter-spacing: 2px; /* Separa las letras. */
+    padding: 10px 20px; /* Espacio interno vertical y horizontal. */
+}
+
+
+/* ==========================================================
+   HEADER
+   ========================================================== */
+
+/**
+ * @brief Encabezado fijo visualmente durante el desplazamiento.
+ *
+ * @par Glosario
+ * - sticky: se mantiene pegado al borde al hacer scroll.
+ * - flex: distribuye logo y navegación.
+ * - space-between: coloca un grupo a cada extremo.
+ */
+.header {
+    min-height: 88px; /* Altura mínima del encabezado. */
+    padding: 0 7%; /* Espacio horizontal proporcional. */
+    background: rgba(255, 255, 255, 0.97); /* Blanco casi opaco. */
+    display: flex; /* Activa Flexbox. */
+    align-items: center; /* Centra verticalmente. */
+    justify-content: space-between; /* Separa logo y menú. */
+    position: sticky; /* Mantiene el header visible. */
+    top: 0; /* Lo fija al borde superior. */
+    z-index: 1000; /* Lo coloca sobre el contenido normal. */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* Línea inferior tenue. */
+}
+
+/* Organiza icono y texto del logo. */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 13px; /* Espacio entre icono y texto. */
+}
+
+/* Círculo con iniciales DE. */
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%; /* Lo vuelve circular. */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--wine);
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    box-shadow: 0 7px 20px rgba(107, 39, 55, .25);
+}
+
+/* Coloca nombre y subtítulo uno debajo del otro. */
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Nombre de la marca. */
+.logo-text span {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    color: var(--wine-dark);
+    font-weight: 700;
+}
+
+/* Subtítulo de la marca. */
+.logo-text small {
+    font-size: 8px;
+    letter-spacing: 2.5px;
+    color: var(--gold);
+    margin-top: 2px;
+}
+
+/* Menú principal. */
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* Enlaces directos hijos de .nav. */
+.nav > a {
+    font-size: 14px;
+    font-weight: 600;
+    position: relative; /* Permite posicionar ::after respecto al enlace. */
+}
+
+/* Línea decorativa que inicia con ancho cero. */
+.nav > a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 1px;
+    background: var(--wine);
+    transition: .3s;
+}
+
+/* Expande la línea cuando el cursor pasa sobre el enlace. */
+.nav > a:hover::after {
+    width: 100%;
+}
+
+/* Botón de carrito del header. */
+.nav-cart {
+    border: none;
+    background: var(--wine);
+    color: white;
+    border-radius: 50px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+/* Efecto del botón de carrito. */
+.nav-cart:hover {
+    background: var(--wine-dark);
+    transform: translateY(-2px);
+}
+
+/* Burbuja numérica dentro del carrito. */
+.nav-cart strong {
+    width: 23px;
+    height: 23px;
+    background: white;
+    color: var(--wine);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+}
+
+
+/* ==========================================================
+   HERO
+   ========================================================== */
+
+/**
+ * @brief Portada principal con imagen de fondo.
+ *
+ * @par Glosario
+ * - cover: escala la imagen para cubrir el área.
+ * - relative: crea contexto para elementos absolute internos.
+ */
+.hero {
+    min-height: 690px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background-image:
+        url("https://loremflickr.com/1600/1000/luxury,cake,bakery?lock=900");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Capa oscura sobre la imagen. */
+.hero-overlay {
+    position: absolute;
+    inset: 0; /* Equivale a top/right/bottom/left = 0. */
+    background:
+        linear-gradient(
+            90deg,
+            rgba(38, 20, 20, 0.88) 0%,
+            rgba(50, 25, 25, 0.72) 42%,
+            rgba(50, 25, 25, 0.15) 80%
+        );
+}
+
+/* Contenido visible sobre la capa. */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 710px;
+    color: white;
+}
+
+/* Etiquetas pequeñas. */
+.hero-label,
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    color: var(--rose-light);
+}
+
+/* Título principal. */
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(48px, 6vw, 78px); /* Tamaño adaptable. */
+    line-height: 1.03;
+    margin: 18px 0 24px;
+    font-weight: 600;
+}
+
+/* Parte destacada del título. */
+.hero h1 span {
+    display: block;
+    color: #e9b7bd;
+    font-style: italic;
+}
+
+/* Texto descriptivo. */
+.hero p {
+    max-width: 600px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #f5e9e7;
+}
+
+/* Agrupa botones. */
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+/* Estilo compartido por ambos botones. */
+.btn-primary,
+.btn-secondary {
+    border-radius: 3px;
+    padding: 15px 28px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+/* Botón principal. */
+.btn-primary {
+    background: var(--rose);
+    color: white;
+    border: 1px solid var(--rose);
+}
+
+/* Botón secundario. */
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, .7);
+}
+
+/* Ambos botones suben al pasar el cursor. */
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-3px);
+}
+
+/* El secundario cambia a fondo blanco. */
+.btn-secondary:hover {
+    background: white;
+    color: var(--wine);
+}
+
+/* Indicadores de beneficios. */
+.hero-benefits {
+    display: flex;
+    gap: 50px;
+    margin-top: 55px;
+}
+
+/* Cada indicador usa una columna. */
+.hero-benefits div {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Valor destacado. */
+.hero-benefits strong {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+}
+
+/* Descripción del indicador. */
+.hero-benefits span {
+    font-size: 11px;
+    color: #e8d5d1;
+    letter-spacing: 1px;
+    margin-top: 3px;
+}
+
+
+/* ==========================================================
+   SERVICIOS
+   ========================================================== */
+
+/* Contenedor de servicios. */
+.services {
+    max-width: 1400px;
+    margin: -38px auto 0; /* Sube la sección sobre el hero. */
+    position: relative;
+    z-index: 5;
+    background: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Cuatro columnas iguales. */
+    box-shadow: var(--shadow);
+}
+
+/* Cada servicio. */
+.services article {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 27px;
+    border-right: 1px solid var(--border);
+}
+
+/* Quita el borde del último servicio. */
+.services article:last-child {
+    border-right: none;
+}
+
+/* Icono circular. */
+.service-icon {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--cream);
+    color: var(--wine);
+    font-size: 20px;
+}
+
+/* Título del servicio. */
+.services h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+}
+
+/* Descripción del servicio. */
+.services p {
+    font-size: 12px;
+    color: var(--gray);
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+
+/* ==========================================================
+   SECCIONES GENERALES
+   ========================================================== */
+
+/* Padding compartido por panel y catálogo. */
+.management,
+.catalogo {
+    padding: 110px 6%;
+}
+
+/* Fondo del panel. */
+.management {
+    background: var(--cream);
+}
+
+/* Encabezado centrado de secciones. */
+.section-heading {
+    max-width: 760px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Etiqueta superior. */
+.section-heading > span {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+/* Título de sección. */
+.section-heading h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--wine-dark);
+    font-size: clamp(35px, 4vw, 52px);
+    margin: 10px 0 15px;
+}
+
+/* Texto descriptivo de sección. */
+.section-heading p {
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   PANEL ADMINISTRATIVO
+   ========================================================== */
+
+/* Cuadrícula del panel. */
+.management-grid {
+    max-width: 1300px;
+    margin: 55px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Tarjeta individual. */
+.management-card {
+    min-height: 300px;
+    padding: 32px;
+    background: white;
+    border: 1px solid var(--border);
+    position: relative;
+    transition: .35s;
+    cursor: pointer;
+}
+
+/* Efecto de elevación. */
+.management-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow);
+    border-color: transparent;
+}
+
+/* Número de tarjeta. */
+.management-number {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    color: #ddd2cc;
+    font-family: "Playfair Display", serif;
+}
+
+/* Icono circular de tarjeta. */
+.management-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: var(--cream-dark);
+    color: var(--wine);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Título de tarjeta. */
+.management-card h3 {
+    font-family: "Playfair Display", serif;
+    color: var(--wine-dark);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+/* Descripción de tarjeta. */
+.management-card p {
+    color: var(--gray);
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* Enlace visual inferior. */
+.management-link {
+    display: inline-block;
+    margin-top: 28px;
+    color: var(--wine);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+
+/* ==========================================================
+   CATÁLOGO
+   ========================================================== */
+
+/* Fondo blanco del catálogo. */
+.catalogo {
+    background: white;
+}
+
+/* Contenedor de buscador y ordenamiento. */
+.catalog-tools {
+    max-width: 1300px;
+    margin: 50px auto 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+/* Caja del buscador. */
+.search-box {
+    flex: 1;
+    max-width: 600px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid var(--border);
+    background: var(--cream);
+    padding: 0 17px;
+}
+
+/* Campo interno de búsqueda. */
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+/* Selector de orden. */
+.catalog-tools select {
+    border: 1px solid var(--border);
+    background: white;
+    color: var(--brown);
+    padding: 0 17px;
+    outline: none;
+}
+
+/* Contenedor de filtros. */
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 35px 0;
+}
+
+/* Botón de filtro. */
+.filter-btn {
+    padding: 11px 22px;
+    border-radius: 40px;
+    border: 1px solid var(--border);
+    background: white;
+    color: var(--brown);
+    transition: .3s;
+}
+
+/* Estado activo y hover de filtros. */
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--wine);
+    color: white;
+    border-color: var(--wine);
+}
+
+/* Línea de cantidad de resultados. */
+.results-info {
+    max-width: 1300px;
+    margin: 0 auto 25px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 15px;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+
+/* ==========================================================
+   PRODUCTOS
+   ========================================================== */
+
+/* Cuadrícula donde JS inserta productos. */
+.product-grid {
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px 20px;
+}
+
+/* Tarjeta de producto. */
+.product-card {
+    background: white;
+    transition: .35s;
+    position: relative;
+}
+
+/* Tarjeta sube al pasar el mouse. */
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+/* Marco de la imagen. */
+.product-image-container {
+    height: 300px;
+    position: relative;
+    overflow: hidden; /* Oculta la parte que salga del marco. */
+    background: var(--cream);
+}
+
+/* Imagen del producto. */
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Llena el espacio sin deformarse. */
+    transition: transform .6s ease;
+}
+
+/* Zoom de imagen. */
+.product-card:hover .product-image {
+    transform: scale(1.07);
+}
+
+/* Etiqueta BEST SELLER, PREMIUM, etc. */
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(255, 255, 255, .93);
+    color: var(--wine);
+    padding: 7px 12px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+/* Botón visual de favorito. */
+.favorite {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    background: rgba(255, 255, 255, .94);
+    border-radius: 50%;
+    font-size: 17px;
+    transition: .3s;
+    z-index: 2;
+}
+
+/* Cambio del favorito al pasar el cursor. */
+.favorite:hover {
+    background: var(--wine);
+    color: white;
+}
+
+/* Texto del producto. */
+.product-info {
+    padding: 20px 5px;
+}
+
+/* Categoría. */
+.product-category {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+/* Nombre del producto. */
+.product-info h3 {
+    font-family: "Playfair Display", serif;
+    color: var(--wine-dark);
+    font-size: 21px;
+    margin: 7px 0;
+}
+
+/* Descripción. */
+.product-description {
+    color: var(--gray);
+    line-height: 1.6;
+    font-size: 13px;
+    min-height: 42px;
+}
+
+/* Fila inferior: precio + botón. */
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+/* Precio. */
+.product-price {
+    font-family: "Playfair Display", serif;
+    color: var(--wine);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Botón agregar al carrito. */
+.add-cart {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: var(--wine);
+    color: white;
+    font-size: 20px;
+    transition: .3s;
+}
+
+/* Efecto de rotación. */
+.add-cart:hover {
+    transform: rotate(90deg);
+    background: var(--wine-dark);
+}
+
+
+/* ==========================================================
+   NOSOTROS
+   ========================================================== */
+
+/* Sección en dos columnas. */
+.about {
+    background: var(--cream-dark);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 680px;
+}
+
+/* Marco de la imagen. */
+.about-image {
+    min-height: 680px;
+    position: relative;
+}
+
+/* Imagen completa. */
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Sello circular. */
+.about-badge {
+    position: absolute;
+    bottom: 40px;
+    right: -60px;
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: var(--wine);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 7px solid var(--cream-dark);
+}
+
+/* Palabra Dulce. */
+.about-badge strong {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+}
+
+/* Palabra Encanto. */
+.about-badge span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Texto de la sección. */
+.about-content {
+    padding: 100px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Título. */
+.about-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 4vw, 55px);
+    color: var(--wine-dark);
+    line-height: 1.15;
+    margin: 15px 0 28px;
+}
+
+/* Parte en cursiva. */
+.about-content h2 em {
+    color: var(--rose);
+}
+
+/* Párrafos. */
+.about-content p {
+    color: var(--gray);
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+/* Beneficios en dos columnas. */
+.about-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--wine);
+}
+
+
+/* ==========================================================
+   CTA
+   ========================================================== */
+
+/* Bloque de llamada a la acción. */
+.cta {
+    padding: 110px 20px;
+    text-align: center;
+    background: var(--wine-dark);
+    color: white;
+}
+
+/* Etiqueta superior. */
+.cta > span {
+    color: var(--rose-light);
+    letter-spacing: 5px;
+    font-size: 10px;
+}
+
+/* Título. */
+.cta h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 15px 0;
+}
+
+/* Texto. */
+.cta p {
+    color: #ddc8c5;
+}
+
+/* Botón. */
+.cta button {
+    margin-top: 30px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    padding: 14px 30px;
+    transition: .3s;
+}
+
+/* Hover del botón. */
+.cta button:hover {
+    background: white;
+    color: var(--wine);
+}
+
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+
+/* Fondo general del pie. */
+footer {
+    background: #241817;
+    color: #d3c4c0;
+}
+
+/* Cuatro columnas del footer. */
+.footer-grid {
+    max-width: 1300px;
+    margin: auto;
+    padding: 70px 30px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+}
+
+/* Logo textual. */
+.footer-logo {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+/* Párrafos. */
+.footer-grid p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Títulos de columnas. */
+.footer-grid h4 {
+    color: white;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 18px;
+}
+
+/* Enlaces. */
+.footer-grid a {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+/* Hover de enlaces. */
+.footer-grid a:hover {
+    color: var(--rose-light);
+}
+
+/* Barra inferior. */
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.1);
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+}
+
+
+/* ==========================================================
+   CARRITO
+   ========================================================== */
+
+/* Fondo oscuro. */
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(21, 12, 11, .55);
+    z-index: 1998;
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+}
+
+/* Estado visible del fondo. */
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Panel lateral. */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -500px; /* Fuera de la pantalla cuando está cerrado. */
+    width: 450px;
+    max-width: 100%;
+    height: 100vh;
+    z-index: 2000;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    transition: .4s;
+}
+
+/* Estado abierto. */
+.cart-sidebar.active {
+    right: 0;
+}
+
+/* Encabezado del carrito. */
+.cart-header {
+    padding: 30px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Etiqueta. */
+.cart-header span {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 9px;
+}
+
+/* Título. */
+.cart-header h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--wine-dark);
+    font-size: 29px;
+}
+
+/* Botones X. */
+.close-button,
+.modal-close {
+    border: none;
+    background: none;
+    font-size: 32px;
+    color: var(--gray);
+}
+
+/* Área desplazable de productos. */
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 25px 30px;
+}
+
+/* Carrito vacío. */
+.empty-cart {
+    text-align: center;
+    padding: 80px 10px;
+    color: var(--gray);
+}
+
+/* Icono vacío. */
+.empty-cart span {
+    display: block;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* Fila de producto del carrito. */
+.cart-item {
+    display: grid;
+    grid-template-columns: 75px 1fr auto;
+    gap: 15px;
+    border-bottom: 1px solid var(--border);
+    padding: 15px 0;
+}
+
+/* Imagen pequeña. */
+.cart-item img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+}
+
+/* Nombre. */
+.cart-item h4 {
+    font-family: "Playfair Display", serif;
+    color: var(--wine-dark);
+}
+
+/* Subtotal. */
+.cart-item p {
+    color: var(--wine);
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+/* Botón eliminar. */
+.cart-item button {
+    border: none;
+    background: transparent;
+    color: #a7857e;
+}
+
+/* Parte inferior del carrito. */
+.cart-footer {
+    padding: 25px 30px;
+    border-top: 1px solid var(--border);
+}
+
+/* Línea total. */
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* Total monetario. */
+.cart-total strong {
+    font-family: "Playfair Display", serif;
+    color: var(--wine);
+    font-size: 24px;
+}
+
+/* Botón confirmar. */
+.btn-checkout {
+    width: 100%;
+    border: none;
+    background: var(--wine);
+    color: white;
+    padding: 16px;
+    font-weight: 700;
+}
+
+
+/* ==========================================================
+   MODALES
+   ========================================================== */
+
+/* Fondo y centrado general del modal. */
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    background: rgba(25, 15, 14, .7);
+    display: none; /* Oculto por defecto. */
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Estado visible. */
+.modal.active {
+    display: flex;
+}
+
+/* Caja blanca del modal. */
+.modal-content {
+    width: 100%;
+    max-width: 540px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    padding: 45px;
+    position: relative;
+    box-shadow: var(--shadow);
+}
+
+/* Posición del botón X. */
+.modal-close {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+}
+
+/* Título. */
+.modal-content h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--wine-dark);
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+/* Párrafo inicial. */
+.modal-content > p {
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+/* Etiquetas de formulario. */
+.modal-content label {
+    display: block;
+    margin: 15px 0 7px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Campos de formulario. */
+.modal-content input,
+.modal-content select,
+.modal-content textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    background: var(--cream);
+    outline: none;
+}
+
+/* Área de descripción. */
+.modal-content textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Botón guardar. */
+.btn-modal {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    background: var(--wine);
+    color: white;
+    font-weight: 700;
+}
+
+/* Cuadrícula del resumen. */
+.sales-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+/* Caja de indicador. */
+.sales-grid div {
+    background: var(--cream);
+    padding: 25px 15px;
+    text-align: center;
+}
+
+/* Nombre del indicador. */
+.sales-grid span {
+    display: block;
+    color: var(--gray);
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+/* Valor del indicador. */
+.sales-grid strong {
+    font-family: "Playfair Display", serif;
+    color: var(--wine);
+    font-size: 27px;
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+
+/**
+ * @brief Ajustes para pantallas menores o iguales a 1100 px.
+ *
+ * @par Glosario
+ * - @media: aplica reglas solo bajo ciertas condiciones.
+ * - max-width: ancho máximo para activar estas reglas.
+ */
+@media (max-width: 1100px) {
+
+    /* El catálogo pasa de 4 a 3 columnas. */
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* El panel pasa a 2 columnas. */
+    .management-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Los servicios pasan a 2 columnas. */
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Ajusta la posición del sello. */
+    .about-badge {
+        right: -45px;
+    }
+}
+
+/**
+ * @brief Ajustes para tablets y pantallas menores o iguales a 850 px.
+ */
+@media (max-width: 850px) {
+
+    /* Oculta enlaces para ahorrar espacio. */
+    .nav > a {
+        display: none;
+    }
+
+    /* Reduce la altura mínima del hero. */
+    .hero {
+        min-height: 650px;
+    }
+
+    /* Oscurece más la portada en pantallas pequeñas. */
+    .hero-overlay {
+        background: rgba(40, 20, 22, .75);
+    }
+
+    /* Productos en dos columnas. */
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Nosotros pasa a una columna. */
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    /* Ajusta altura de imagen. */
+    .about-image {
+        min-height: 500px;
+    }
+
+    /* Mueve el sello dentro del área visible. */
+    .about-badge {
+        right: 30px;
+    }
+
+    /* Footer pasa a dos columnas. */
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/**
+ * @brief Ajustes para celulares de hasta 600 px.
+ */
+@media (max-width: 600px) {
+
+    .header {
+        padding: 0 4%;
+    }
+
+    /* Oculta el subtítulo del logo. */
+    .logo-text small {
+        display: none;
+    }
+
+    /* Oculta la palabra Pedido pero conserva icono y contador. */
+    .nav-cart span {
+        display: none;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero-benefits {
+        gap: 20px;
+    }
+
+    /* Servicios en una sola columna. */
+    .services {
+        margin-top: 0;
+        grid-template-columns: 1fr;
+    }
+
+    .management,
+    .catalogo {
+        padding: 80px 5%;
+    }
+
+    /* Panel y productos en una columna. */
+    .management-grid,
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Aumenta altura visual de imágenes en móvil. */
+    .product-image-container {
+        height: 390px;
+    }
+
+    /* Buscador y selector se apilan verticalmente. */
+    .catalog-tools {
+        flex-direction: column;
+    }
+
+    .catalog-tools select {
+        padding: 15px;
+    }
+
+    .about-content {
+        padding: 70px 8%;
+    }
+
+    /* Beneficios de Nosotros en una columna. */
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer en una columna. */
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Indicadores de ventas en una columna. */
+    .sales-grid {
+        grid-template-columns: 1fr;
+    }
+}

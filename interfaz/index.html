@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+
+<!--!
+@file index.html
+@brief Interfaz web principal de la Repostería Dulce Encanto.
+@details
+Este archivo define la estructura visual completa de la aplicación:
+encabezado, portada, servicios, panel administrativo, catálogo,
+buscador, filtros, carrito, formulario de productos, ventas y pie de página.
+
+@par Glosario general de index.html
+- HTML: lenguaje de marcado que define la estructura de una página.
+- etiqueta: elemento escrito entre < y >.
+- atributo: propiedad adicional de una etiqueta.
+- class: nombre reutilizable utilizado principalmente por CSS.
+- id: identificador único utilizado por CSS o JavaScript.
+- onclick: evento que ejecuta JavaScript al hacer clic.
+- oninput: evento que se ejecuta cuando cambia el contenido de un campo.
+- onchange: evento que se ejecuta cuando cambia una selección.
+- section: sección temática de una página.
+- div: contenedor genérico.
+- span: contenedor de texto en línea.
+- button: botón interactivo.
+- input: campo de entrada.
+- select: lista desplegable.
+-->
+
+<!-- Define que el documento utiliza HTML5. -->
+<html lang="es">
+
+<!-- Contiene configuración que no se muestra directamente en la página. -->
+<head>
+
+    <!-- Permite mostrar correctamente acentos, ñ y caracteres especiales. -->
+    <meta charset="UTF-8">
+
+    <!-- Hace que la interfaz se adapte al ancho de celulares, tablets y computadoras. -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <!-- Describe brevemente el contenido de la página. -->
+    <meta
+        name="description"
+        content="Dulce Encanto - Repostería artesanal premium"
+    >
+
+    <!-- Texto que aparece en la pestaña del navegador. -->
+    <title>Dulce Encanto | Repostería Premium</title>
+
+    <!-- Prepara la conexión con Google Fonts para cargar más rápido. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <!-- Prepara la conexión con el servidor donde se alojan las fuentes. -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Importa las fuentes DM Sans y Playfair Display. -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Conecta este HTML con la hoja de estilos estilos.css. -->
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<!-- Inicia todo el contenido visible de la página. -->
+<body>
+
+    <!--!
+    @section html_barra Barra superior
+    @brief Mensaje de identidad y calidad de la repostería.
+    -->
+
+    <!-- Crea una franja informativa superior. -->
+    <div class="top-bar">
+        ✦ Repostería artesanal elaborada con ingredientes seleccionados ✦
+    </div>
+
+
+    <!--!
+    @section html_header Encabezado principal
+    @brief Contiene logotipo, navegación y acceso al carrito.
+    -->
+
+    <!-- Crea el encabezado principal. -->
+    <header class="header">
+
+        <!-- El logotipo funciona también como enlace hacia la sección inicio. -->
+        <a href="#inicio" class="logo">
+
+            <!-- Muestra las iniciales DE dentro del logotipo. -->
+            <div class="logo-icon">DE</div>
+
+            <!-- Agrupa el nombre comercial y el subtítulo. -->
+            <div class="logo-text">
+
+                <!-- Nombre principal de la marca. -->
+                <span>Dulce Encanto</span>
+
+                <!-- Texto secundario del logotipo. -->
+                <small>PASTELERÍA ARTESANAL</small>
+
+            </div>
+        </a>
+
+        <!-- Crea el menú de navegación. -->
+        <nav class="nav">
+
+            <!-- Lleva a la portada. -->
+            <a href="#inicio">Inicio</a>
+
+            <!-- Lleva al catálogo. -->
+            <a href="#productos">Colección</a>
+
+            <!-- Lleva a la sección Nosotros. -->
+            <a href="#nosotros">Nosotros</a>
+
+            <!--
+            Al hacer clic llama a abrirCarrito(), definida en script.js.
+            -->
+            <button class="nav-cart" onclick="abrirCarrito()">
+
+                <!-- Icono visual del pedido. -->
+                🛍️
+
+                <!-- Texto del botón. -->
+                <span>Pedido</span>
+
+                <!--
+                Contador dinámico.
+                JavaScript actualiza este número cuando se agregan productos.
+                -->
+                <strong id="contadorCarrito">0</strong>
+
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- Inicia el contenido principal. -->
+    <main>
+
+
+        <!--!
+        @section html_hero Portada
+        @brief Presenta el mensaje principal de Dulce Encanto.
+        -->
+
+        <!--
+        id="inicio" permite que los enlaces con href="#inicio"
+        desplacen la página hasta esta sección.
+        -->
+        <section class="hero" id="inicio">
+
+            <!-- Capa oscura que mejora la lectura del texto sobre la foto. -->
+            <div class="hero-overlay"></div>
+
+            <!-- Contenedor del texto principal. -->
+            <div class="hero-content">
+
+                <!-- Etiqueta pequeña sobre el título. -->
+                <span class="hero-label">REPOSTERÍA DE AUTOR</span>
+
+                <!-- Título principal. -->
+                <h1>
+                    Momentos especiales
+                    <!-- Parte destacada del título. -->
+                    <span>merecen algo extraordinario.</span>
+                </h1>
+
+                <!-- Descripción de la propuesta de la repostería. -->
+                <p>
+                    Descubre nuestra colección de pasteles,
+                    gelatinas, cupcakes y pancakes elaborados
+                    artesanalmente para convertir cada ocasión
+                    en un recuerdo inolvidable.
+                </p>
+
+                <!-- Agrupa los botones principales. -->
+                <div class="hero-buttons">
+
+                    <!--
+                    Llama a irProductos() para desplazarse al catálogo.
+                    -->
+                    <button class="btn-primary" onclick="irProductos()">
+                        Explorar colección
+                    </button>
+
+                    <!--
+                    Llama a abrirCarrito() para mostrar el panel del pedido.
+                    -->
+                    <button class="btn-secondary" onclick="abrirCarrito()">
+                        Ver mi pedido
+                    </button>
+
+                </div>
+
+                <!-- Muestra tres datos destacados. -->
+                <div class="hero-benefits">
+
+                    <!-- Cantidad de creaciones. -->
+                    <div>
+                        <strong>50+</strong>
+                        <span>Creaciones</span>
+                    </div>
+
+                    <!-- Tipo de preparación. -->
+                    <div>
+                        <strong>100%</strong>
+                        <span>Artesanal</span>
+                    </div>
+
+                    <!-- Calidad de ingredientes. -->
+                    <div>
+                        <strong>Premium</strong>
+                        <span>Ingredientes</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!--!
+        @section html_servicios Servicios
+        @brief Muestra atributos de calidad de la repostería.
+        -->
+
+        <!-- Contenedor de las cuatro características principales. -->
+        <section class="services">
+
+            <!-- Primer servicio. -->
+            <article>
+                <div class="service-icon">♡</div>
+                <div>
+                    <h3>Hecho con detalle</h3>
+                    <p>Cada pieza es preparada artesanalmente.</p>
+                </div>
+            </article>
+
+            <!-- Segundo servicio. -->
+            <article>
+                <div class="service-icon">✦</div>
+                <div>
+                    <h3>Ingredientes premium</h3>
+                    <p>Seleccionamos ingredientes de alta calidad.</p>
+                </div>
+            </article>
+
+            <!-- Tercer servicio. -->
+            <article>
+                <div class="service-icon">🎂</div>
+                <div>
+                    <h3>Para toda ocasión</h3>
+                    <p>Cumpleaños, eventos y momentos especiales.</p>
+                </div>
+            </article>
+
+            <!-- Cuarto servicio. -->
+            <article>
+                <div class="service-icon">✨</div>
+                <div>
+                    <h3>Diseño exclusivo</h3>
+                    <p>Postres que destacan por sabor y presentación.</p>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!--!
+        @section html_administracion Panel administrativo
+        @brief Accesos para productos, altas, pedidos y ventas.
+        -->
+
+        <!-- Sección del panel administrativo. -->
+        <section class="management">
+
+            <!-- Encabezado del panel. -->
+            <div class="section-heading">
+                <span>ADMINISTRACIÓN</span>
+                <h2>Panel Dulce Encanto</h2>
+                <p>
+                    Administra fácilmente los productos,
+                    pedidos y ventas de la repostería.
+                </p>
+            </div>
+
+            <!-- Cuadrícula de opciones. -->
+            <div class="management-grid">
+
+                <!--
+                Tarjeta 01.
+                Al hacer clic ejecuta irProductos().
+                -->
+                <article class="management-card" onclick="irProductos()">
+                    <span class="management-number">01</span>
+                    <div class="management-icon">🍰</div>
+                    <h3>Productos</h3>
+                    <p>Consulta el catálogo completo de productos.</p>
+                    <span class="management-link">Explorar catálogo →</span>
+                </article>
+
+                <!--
+                Tarjeta 02.
+                Ejecuta mostrarFormulario().
+                -->
+                <article class="management-card" onclick="mostrarFormulario()">
+                    <span class="management-number">02</span>
+                    <div class="management-icon">＋</div>
+                    <h3>Agregar producto</h3>
+                    <p>Registra nuevos productos en el catálogo.</p>
+                    <span class="management-link">Nuevo producto →</span>
+                </article>
+
+                <!--
+                Tarjeta 03.
+                Ejecuta abrirCarrito().
+                -->
+                <article class="management-card" onclick="abrirCarrito()">
+                    <span class="management-number">03</span>
+                    <div class="management-icon">🛍</div>
+                    <h3>Pedidos</h3>
+                    <p>Consulta y administra el pedido actual.</p>
+                    <span class="management-link">Ver pedido →</span>
+                </article>
+
+                <!--
+                Tarjeta 04.
+                Ejecuta mostrarVentas().
+                -->
+                <article class="management-card" onclick="mostrarVentas()">
+                    <span class="management-number">04</span>
+                    <div class="management-icon">$</div>
+                    <h3>Ventas</h3>
+                    <p>Consulta indicadores del sistema de ventas.</p>
+                    <span class="management-link">Ver información →</span>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!--!
+        @section html_catalogo Catálogo
+        @brief Contiene búsqueda, filtros, ordenamiento y tarjetas de productos.
+        -->
+
+        <!--
+        id="productos" permite navegar hasta esta sección.
+        -->
+        <section class="catalogo" id="productos">
+
+            <!-- Encabezado del catálogo. -->
+            <div class="section-heading">
+                <span>NUESTRA COLECCIÓN</span>
+                <h2>Un dulce para cada momento</h2>
+                <p>
+                    Explora nuestras creaciones artesanales
+                    y encuentra tu favorita.
+                </p>
+            </div>
+
+            <!-- Agrupa buscador y ordenamiento. -->
+            <div class="catalog-tools">
+
+                <!-- Contenedor del buscador. -->
+                <div class="search-box">
+
+                    <!-- Icono visual de búsqueda. -->
+                    <span>🔎</span>
+
+                    <!--
+                    oninput llama a buscarProductos() mientras el usuario escribe.
+                    -->
+                    <input
+                        type="text"
+                        id="buscador"
+                        placeholder="Buscar pastel, cupcake, gelatina..."
+                        oninput="buscarProductos()"
+                    >
+
+                </div>
+
+                <!--
+                Lista desplegable de ordenamiento.
+                onchange llama a ordenarProductos().
+                -->
+                <select id="ordenPrecio" onchange="ordenarProductos()">
+
+                    <!-- Orden original. -->
+                    <option value="default">Ordenar productos</option>
+
+                    <!-- Orden ascendente por precio. -->
+                    <option value="menor">Precio: menor a mayor</option>
+
+                    <!-- Orden descendente por precio. -->
+                    <option value="mayor">Precio: mayor a menor</option>
+
+                    <!-- Orden alfabético. -->
+                    <option value="nombre">Nombre A - Z</option>
+
+                </select>
+
+            </div>
+
+            <!-- Contenedor de filtros por categoría. -->
+            <div class="filters">
+
+                <!--
+                this envía el propio botón a filtrarProductos().
+                -->
+                <button
+                    class="filter-btn active"
+                    onclick="filtrarProductos('Todos', this)"
+                >
+                    Todos
+                </button>
+
+                <!-- Filtro de pasteles. -->
+                <button
+                    class="filter-btn"
+                    onclick="filtrarProductos('Pasteles', this)"
+                >
+                    🎂 Pasteles
+                </button>
+
+                <!-- Filtro de gelatinas. -->
+                <button
+                    class="filter-btn"
+                    onclick="filtrarProductos('Gelatinas', this)"
+                >
+                    🍮 Gelatinas
+                </button>
+
+                <!-- Filtro de cupcakes. -->
+                <button
+                    class="filter-btn"
+                    onclick="filtrarProductos('Cupcakes', this)"
+                >
+                    🧁 Cupcakes
+                </button>
+
+                <!-- Filtro de pancakes. -->
+                <button
+                    class="filter-btn"
+                    onclick="filtrarProductos('Pancakes', this)"
+                >
+                    🥞 Pancakes
+                </button>
+
+            </div>
+
+            <!--
+            Muestra cuántos productos cumplen los filtros.
+            JavaScript actualiza su contenido.
+            -->
+            <div class="results-info">
+                <span id="cantidadResultados">50 productos</span>
+            </div>
+
+            <!--
+            Contenedor inicialmente vacío.
+            mostrarProductos() genera aquí las tarjetas desde JavaScript.
+            -->
+            <div id="listaProductos" class="product-grid"></div>
+
+        </section>
+
+
+        <!--!
+        @section html_nosotros Nosotros
+        @brief Explica la identidad y valores de la repostería.
+        -->
+
+        <!-- Sección informativa. -->
+        <section class="about" id="nosotros">
+
+            <!-- Contenedor de imagen. -->
+            <div class="about-image">
+
+                <!-- Imagen representativa de repostería artesanal. -->
+                <img
+                    src="https://loremflickr.com/900/1100/bakery,cake?lock=301"
+                    alt="Repostería artesanal Dulce Encanto"
+                >
+
+                <!-- Sello visual sobre la imagen. -->
+                <div class="about-badge">
+                    <strong>Dulce</strong>
+                    <span>Encanto</span>
+                </div>
+
+            </div>
+
+            <!-- Contenido textual. -->
+            <div class="about-content">
+
+                <!-- Etiqueta de sección. -->
+                <span class="eyebrow">NUESTRA ESENCIA</span>
+
+                <!-- Título informativo. -->
+                <h2>
+                    Repostería creada para
+                    <em>disfrutar y recordar.</em>
+                </h2>
+
+                <!-- Primer párrafo. -->
+                <p>
+                    En Dulce Encanto creemos que un postre puede
+                    convertirse en el centro de un momento especial.
+                    Por ello cuidamos cada detalle, desde la selección
+                    de ingredientes hasta la presentación final.
+                </p>
+
+                <!-- Segundo párrafo. -->
+                <p>
+                    Nuestra colección combina sabores clásicos,
+                    propuestas contemporáneas y acabados elegantes
+                    para crear una experiencia diferente.
+                </p>
+
+                <!-- Lista visual de beneficios. -->
+                <div class="about-features">
+                    <div>✓ Preparación artesanal</div>
+                    <div>✓ Ingredientes seleccionados</div>
+                    <div>✓ Diseños elegantes</div>
+                    <div>✓ Amplia variedad</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--!
+        @section html_cta Llamada a la acción
+        @brief Invita al usuario a explorar nuevamente el catálogo.
+        -->
+
+        <!-- Sección final de invitación. -->
+        <section class="cta">
+
+            <!-- Nombre de la marca. -->
+            <span>DULCE ENCANTO</span>
+
+            <!-- Pregunta principal. -->
+            <h2>¿Listo para elegir tu favorito?</h2>
+
+            <!-- Texto de apoyo. -->
+            <p>Explora nuestras 50 creaciones y prepara tu pedido.</p>
+
+            <!-- Llama a irProductos(). -->
+            <button onclick="irProductos()">Ver colección</button>
+
+        </section>
+
+    </main>
+
+
+    <!--!
+    @section html_footer Pie de página
+    @brief Contiene navegación, categorías, horario e información final.
+    -->
+
+    <!-- Inicia el pie de página. -->
+    <footer>
+
+        <!-- Cuadrícula de cuatro columnas. -->
+        <div class="footer-grid">
+
+            <!-- Información general. -->
+            <div>
+                <div class="footer-logo">Dulce Encanto</div>
+                <p>
+                    Repostería artesanal donde cada creación
+                    está diseñada para hacer especial cualquier
+                    momento.
+                </p>
+            </div>
+
+            <!-- Navegación secundaria. -->
+            <div>
+                <h4>Navegación</h4>
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#nosotros">Nosotros</a>
+            </div>
+
+            <!-- Enlaces visuales a categorías. -->
+            <div>
+                <h4>Colecciones</h4>
+                <a href="#productos">Pasteles</a>
+                <a href="#productos">Gelatinas</a>
+                <a href="#productos">Cupcakes</a>
+                <a href="#productos">Pancakes</a>
+            </div>
+
+            <!-- Horario del negocio. -->
+            <div>
+                <h4>Horario</h4>
+                <p>Lunes - Sábado</p>
+                <p>9:00 AM - 8:00 PM</p>
+            </div>
+
+        </div>
+
+        <!-- Texto legal/académico inferior. -->
+        <div class="footer-bottom">
+            <p>
+                © 2026 Dulce Encanto.
+                Proyecto académico desarrollado en C++.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!--!
+    @section html_overlay Fondo del carrito
+    @brief Oscurece la pantalla mientras el carrito está abierto.
+    -->
+
+    <!--
+    Al hacer clic en el fondo se llama a cerrarCarrito().
+    -->
+    <div id="overlay" class="overlay" onclick="cerrarCarrito()"></div>
+
+
+    <!--!
+    @section html_carrito Carrito de pedidos
+    @brief Panel lateral con productos y total del pedido.
+    -->
+
+    <!-- Panel lateral del carrito. -->
+    <aside id="carrito" class="cart-sidebar">
+
+        <!-- Encabezado del carrito. -->
+        <div class="cart-header">
+
+            <!-- Títulos del panel. -->
+            <div>
+                <span>TU SELECCIÓN</span>
+                <h2>Mi pedido</h2>
+            </div>
+
+            <!-- Botón para cerrar el carrito. -->
+            <button onclick="cerrarCarrito()" class="close-button">×</button>
+
+        </div>
+
+        <!--
+        JavaScript inserta aquí los productos seleccionados.
+        -->
+        <div id="itemsCarrito" class="cart-items"></div>
+
+        <!-- Pie del carrito. -->
+        <div class="cart-footer">
+
+            <!-- Muestra la suma total. -->
+            <div class="cart-total">
+                <span>Total estimado</span>
+
+                <!-- JavaScript actualiza este valor. -->
+                <strong id="totalCarrito">$0.00</strong>
+            </div>
+
+            <!-- Ejecuta finalizarPedido(). -->
+            <button class="btn-checkout" onclick="finalizarPedido()">
+                Confirmar pedido
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!--!
+    @section html_modal_producto Formulario de productos
+    @brief Modal para registrar un nuevo producto.
+    -->
+
+    <!-- Modal inicialmente oculto. -->
+    <div id="modalProducto" class="modal">
+
+        <!-- Contenido del modal. -->
+        <div class="modal-content">
+
+            <!-- Cierra el modal. -->
+            <button class="modal-close" onclick="cerrarFormulario()">×</button>
+
+            <!-- Etiqueta del módulo. -->
+            <span class="eyebrow">ADMINISTRACIÓN</span>
+
+            <!-- Título del formulario. -->
+            <h2>Agregar nuevo producto</h2>
+
+            <!-- Descripción del formulario. -->
+            <p>Registra un producto adicional en el catálogo.</p>
+
+            <!-- Etiqueta del campo nombre. -->
+            <label>Nombre</label>
+
+            <!-- Campo donde se escribe el nombre. -->
+            <input
+                type="text"
+                id="nuevoNombre"
+                placeholder="Ej. Pastel de chocolate"
+            >
+
+            <!-- Etiqueta del selector de categoría. -->
+            <label>Categoría</label>
+
+            <!-- Lista de categorías disponibles. -->
+            <select id="nuevaCategoria">
+                <option value="Pasteles">Pasteles</option>
+                <option value="Gelatinas">Gelatinas</option>
+                <option value="Cupcakes">Cupcakes</option>
+                <option value="Pancakes">Pancakes</option>
+            </select>
+
+            <!-- Etiqueta del precio. -->
+            <label>Precio</label>
+
+            <!-- Campo numérico para precio; min="1" impide valores menores en la interfaz. -->
+            <input
+                type="number"
+                id="nuevoPrecio"
+                placeholder="350"
+                min="1"
+            >
+
+            <!-- Etiqueta de descripción. -->
+            <label>Descripción</label>
+
+            <!-- Campo multilínea para describir el producto. -->
+            <textarea
+                id="nuevaDescripcion"
+                placeholder="Descripción breve del producto"
+            ></textarea>
+
+            <!-- Llama a agregarProductoNuevo(). -->
+            <button class="btn-modal" onclick="agregarProductoNuevo()">
+                Guardar producto
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!--!
+    @section html_modal_ventas Ventas
+    @brief Modal con indicadores básicos de productos y pedido.
+    -->
+
+    <!-- Modal de ventas. -->
+    <div id="modalVentas" class="modal">
+
+        <!-- Contenedor interno del modal. -->
+        <div class="modal-content">
+
+            <!-- Cierra la ventana de ventas. -->
+            <button class="modal-close" onclick="cerrarVentas()">×</button>
+
+            <!-- Etiqueta de la ventana. -->
+            <span class="eyebrow">RESUMEN</span>
+
+            <!-- Título. -->
+            <h2>Información de ventas</h2>
+
+            <!-- Cuadrícula de indicadores. -->
+            <div class="sales-grid">
+
+                <!-- Cantidad de productos del catálogo. -->
+                <div>
+                    <span>Productos</span>
+                    <strong id="ventasProductos">50</strong>
+                </div>
+
+                <!-- Cantidad de artículos del pedido. -->
+                <div>
+                    <span>En pedido</span>
+                    <strong id="ventasPedido">0</strong>
+                </div>
+
+                <!-- Valor monetario del pedido. -->
+                <div>
+                    <span>Valor actual</span>
+                    <strong id="ventasTotal">$0</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!--!
+    @section html_script Conexión JavaScript
+    @brief Carga script.js después de crear todos los elementos HTML.
+    -->
+
+    <!--
+    Conecta la página con la lógica de interacción.
+    Se coloca al final para que los elementos HTML ya existan al ejecutar JavaScript.
+    -->
+    <script src="script.js"></script>
+
+</body>
+</html>
